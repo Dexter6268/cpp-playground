@@ -2,7 +2,7 @@
 
 [中文](README.zh-CN.md)
 
-A collection of C++ exercises with starter code, instructions, expected results, and build commands. The exercise instructions in the source files are in Chinese.
+A collection of C++ exercises with starter code, instructions, expected results, and build commands. Use the series links below for English exercise pages. Each page links to the shared C++ starter code and its Chinese instructions.
 
 ## Exercise series
 
