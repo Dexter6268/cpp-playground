@@ -1,18 +1,20 @@
 # C++ Playground
 
-一套中文 C++ 练习。题目把关键实现留给学习者，源码里附有动手步骤、预期结果和构建命令。
+[中文](README.zh-CN.md)
 
-## 三个练习系列
+A collection of C++ exercises with starter code, instructions, expected results, and build commands. The exercise instructions in the source files are in Chinese.
 
-| 系列 | 内容 |
+## Exercise series
+
+| Series | What you'll practice |
 | --- | --- |
-| [The Cherno 跟课练习](cherno/lessons/README.md) | 跟随第 01–115 集，从编译、对象和容器练到工程与生命周期 |
-| [The Cherno 阶段与总体复习](cherno/review/README.md) | 12 道复习题，从分文件构建到综合帧耗时报告 |
-| [面向对象编程（OOP）](oop/README.md) | 5 个入门示例和 3 个综合练习，包含 C++ 与 Python 对照示例 |
+| [The Cherno lesson exercises](cherno/lessons/README.md) | Episodes 01–115, from compiling your first program to containers, tooling, and object lifetime |
+| [The Cherno review exercises](cherno/review/README.md) | 12 exercises, from building a multi-file program to generating a frame-time report |
+| [Object-oriented programming](oop/README.md) | Five introductory examples and three projects, with some examples in both C++ and Python |
 
-## 开始练习
+## Getting started
 
-安装支持 C++17 的编译器。下面用 GCC 构建 OOP 的第一题。其余练习请按题面给出的命令构建，多文件题目需一起编译。
+Install a compiler that supports C++17. From the repository root, you can build the first OOP example with GCC:
 
 ```bash
 mkdir -p build
@@ -20,8 +22,8 @@ g++ -std=c++17 -Wall -Wextra -pedantic oop/01_class_and_object.cpp -o build/oop-
 ./build/oop-01
 ```
 
-桌面、Web、HTTP 和较新标准库的实验在题面中列出额外依赖和版本要求。
+Use the commands in each exercise for multi-file builds and for exercises that need desktop, Web, HTTP, or newer standard-library dependencies.
 
-## 分支
+## Branches
 
-GitHub 上的 `main` 提供题面、教学示例和待补全的骨架。开始练习时，可以在自己的本地副本中创建分支。仓库维护者的进度保存在本地 `zcy`。
+GitHub hosts `main` with exercise prompts, teaching examples, and starter code. Create a local branch to work through the exercises. The maintainer saves personal progress on a local branch named `zcy`.

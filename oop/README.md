@@ -1,16 +1,18 @@
-# 面向对象编程练习
+# Object-Oriented Programming Exercises
 
-从一个类和两个独立对象开始，逐步练习封装、组合、继承和运行时多态。前五课先运行示例，再完成文件末尾的扩展题。后三课自行设计类，并按题面逐项验证。
+[中文](README.zh-CN.md)
 
-| 练习 | 要点 |
+Start with one class and two independent objects, then practice encapsulation, composition, inheritance, and runtime polymorphism. For the first five lessons, run the example and complete the exercise at the end of the file. For the last three, design the classes and check your implementation against the requirements.
+
+| Exercise | What you'll practice |
 | --- | --- |
-| [01 类、对象和构造函数](01_class_and_object.cpp) | 给一个对象加分，观察另一个对象 |
-| [02 封装](02_encapsulation.cpp) | 通过公开方法维护余额约束 |
-| [03 组合](03_composition.cpp) | 让汽车把启停操作交给自己的发动机 |
-| [04 继承](04_inheritance.cpp) | 新增派生类，复用基类保存的名字 |
-| [05 运行时多态](05_polymorphism.cpp) | 新增图形并交给已有面积接口 |
-| [06 图书借阅](06_review_library.cpp) | 用封装和组合管理每本书的状态 |
-| [07 运费计算](07_review_shipping.cpp) | 用抽象基类提供不同报价规则 |
-| [08 购物车结算](08_review_checkout.cpp) | 组合商品和购物车，再用不同规则结算 |
+| [01 Classes, objects, and constructors](01_class_and_object.cpp) | Update one object's score and check what happens to the other |
+| [02 Encapsulation](02_encapsulation.cpp) | Enforce account balance rules through public methods |
+| [03 Composition](03_composition.cpp) | Let a car delegate starting and stopping to its engine |
+| [04 Inheritance](04_inheritance.cpp) | Add a derived class that reuses a name stored by the base class |
+| [05 Runtime polymorphism](05_polymorphism.cpp) | Add a shape that works with the existing area interface |
+| [06 Library lending](06_review_library.cpp) | Use encapsulation and composition to track each book's lending state |
+| [07 Shipping costs](07_review_shipping.cpp) | Use an abstract base class to provide several pricing rules |
+| [08 Shopping cart checkout](08_review_checkout.cpp) | Combine items into a cart and apply different checkout rules |
 
-在仓库根目录用 C++17 编译选中的源文件。构建产物放在 `build/`。
+From the repository root, compile the chosen source file as C++17 and put the executable in `build/`.

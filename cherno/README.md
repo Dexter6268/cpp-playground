@@ -1,6 +1,8 @@
-# The Cherno C++ 练习
+# The Cherno C++ Exercises
 
-- [跟课练习](lessons/README.md)按课程顺序覆盖第 01–115 集。
-- [阶段与总体复习](review/README.md)包含 12 道综合练习。
+[中文](README.zh-CN.md)
 
-[返回仓库首页](../README.md)
+- [Lesson exercises](lessons/README.md) follow episodes 01–115 in order.
+- [Review exercises](review/README.md) bring together topics from multiple lessons in 12 exercises.
+
+[Repository home](../README.md)
