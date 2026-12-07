@@ -1,0 +1,11 @@
+add menu 0
+add game 16
+add game 21
+add menu 9
+add game 18
+report game
+report menu
+last game
+add intro -1
+last intro
+quit

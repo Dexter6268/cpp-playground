@@ -1,0 +1,46 @@
+{
+    "version": "2.0.0",
+    "tasks": [
+        {
+            "label": "Build active C++ file (debug)",
+            "type": "process",
+            "command": "g++",
+            "args": [
+                "-std=c++17",
+                "-g",
+                "-O0",
+                "-Wall",
+                "-Wextra",
+                "-pedantic",
+                "${file}",
+                "-o",
+                "${workspaceFolder}/build/active-cpp"
+            ],
+            "dependsOn": "Create build directory",
+            "problemMatcher": ["$gcc"]
+        },
+        {
+            "label": "Create build directory",
+            "type": "process",
+            "command": "mkdir",
+            "args": ["-p", "${workspaceFolder}/build"],
+            "problemMatcher": []
+        },
+        {
+            "label": "Build playground (debug)",
+            "type": "process",
+            "command": "g++",
+            "args": [
+                "-g",
+                "-O0",
+                "${workspaceFolder}/main.cpp",
+                "-o",
+                "${workspaceFolder}/build/playground"
+            ],
+            "options": {
+                "cwd": "${workspaceFolder}"
+            },
+            "problemMatcher": ["$gcc"]
+        }
+    ]
+}

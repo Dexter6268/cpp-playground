@@ -1,0 +1,9 @@
+/build/
+/.agents/
+/.aws/
+/.codex/
+/.env
+/.env.*
+*.o
+*.gch
+*.out
