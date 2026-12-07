@@ -2,6 +2,10 @@
 
 [English](README.md)
 
+刚开始学 C++，可以先亲手编译并运行一个小程序。之后每学一个概念，就补一段代码，先猜它会怎么运行，再用实际结果检验自己的理解。
+
+The Cherno 是程序员 Yan Chernikov 在 YouTube 上使用的名字。他制作 C++ 教程，也开发游戏引擎 Hazel。他的 C++ 系列从配置编译器讲起，逐步介绍对象、容器等概念。这里的跟课题可以在看完对应视频后动手做。 [The Cherno 的频道](https://www.youtube.com/@TheCherno) · [C++ 播放列表](https://www.youtube.com/playlist?list=PLlrATfBNZ98dudnM48yfGUldqGD0S4FFb)
+
 一套中文 C++ 练习。题目把关键实现留给学习者，源码里附有动手步骤、预期结果和构建命令。
 
 ## 三个练习系列

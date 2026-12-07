@@ -2,6 +2,10 @@
 
 [中文](README.zh-CN.md)
 
+If you're new to C++, start by building and running a small program yourself. Then take one idea at a time: write the missing code, predict what it will do, and compare your prediction with the result.
+
+The Cherno is the YouTube name of Yan Chernikov, a programmer who teaches C++ and makes the Hazel game engine. His C++ videos cover topics from setting up a compiler to understanding how objects and containers work. The follow-along exercises here give you something to write and test after watching. [The Cherno on YouTube](https://www.youtube.com/@TheCherno) · [C++ playlist](https://www.youtube.com/playlist?list=PLlrATfBNZ98dudnM48yfGUldqGD0S4FFb)
+
 A collection of C++ exercises with starter code, instructions, expected results, and build commands. Use the series links below for English exercise pages. Each page links to the shared C++ starter code and its Chinese instructions.
 
 ## Exercise series
