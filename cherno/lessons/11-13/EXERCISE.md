@@ -6,6 +6,10 @@
 
 A slow frame takes strictly more than 16 ms. Build with debug information, set a breakpoint, and step through the incorrect boundary check. Fix it, add an invalid-input branch, and use a separate optimized build to repeat the checks.
 
+## What the starter does
+
+The commands build two executables. Running either on the original value of 16 prints the deliberately incorrect result `slow`.
+
 ## Self-check
 
 15 and 16 print `normal`, 17 prints `slow`, and −2 prints `invalid`. Both builds agree. With GDB, break at `main` and use `run`, `next`, and `print ms`.

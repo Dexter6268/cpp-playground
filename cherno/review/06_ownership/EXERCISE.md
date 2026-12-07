@@ -6,6 +6,10 @@
 
 Implement `preview` to give a const pointer and `transfer_clip` to move ownership from a nonempty source to an empty target. Use `get()` to observe and `std::move` to transfer the existing object.
 
+## What the starter does
+
+The executable builds, then intentionally stops at the preview check with exit status 1 until the preview is implemented.
+
 ## Self-check
 
 All five starter checks should pass. Explain when a borrowed pointer remains usable after transfer and what changes when the target calls `reset()`.

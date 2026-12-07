@@ -6,6 +6,10 @@
 
 Store the last frame time per scene in a `map`, overwriting older values. Implement a read-only `find_last` returning `optional<int>`, and have the caller print either the value or `missing`.
 
+## What the starter does
+
+It prints `初始场景数 0`.
+
 ## Self-check
 
 Insert menu 0, game 23, game 18. Queries for menu, game, intro print `0 18 missing`. Repeating the missing lookup leaves the map at size two. Check that the lookup compiles with a const map reference.

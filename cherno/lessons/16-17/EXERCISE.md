@@ -6,6 +6,10 @@
 
 Write `take_one(int&)` to decrement positive stock and report success. Write `try_take(int*)` to reject a null pointer and otherwise call the first function. Compare the address of the caller's stock with the address of the reference parameter.
 
+## What the starter does
+
+The stub functions return false for all four calls, so it prints `0 0 0 0` and stock remains 2.
+
 ## Self-check
 
 Starting from stock 2, the four starter calls return `1 1 0 0`; stock ends at zero. The null case must not read the stock.

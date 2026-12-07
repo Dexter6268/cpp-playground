@@ -6,6 +6,10 @@
 
 Create shared owners for A, B, and C and a weak observer list. Print locked characters, release B's last owner, and write cleanup. Compare reserving three slots with constructing three empty observers, then compare push and emplace. Give owner and observer variables descriptive names.
 
+## What the starter does
+
+It prints `A 已创建，观察项 0`.
+
 ## Self-check
 
 B no longer locks, and cleanup leaves A and C in order. The reserved list has size zero before insertions and reaches 1, 2, 3; the pre-sized list starts at 3. Empty cleanup is safe.

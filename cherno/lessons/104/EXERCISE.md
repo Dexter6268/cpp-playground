@@ -6,6 +6,10 @@
 
 Build the Web starter and find the function called every frame. Implement the space counter. Compare held-key detection with just-pressed detection, and add a status message.
 
+## What the starter does
+
+Once the Web dependencies are installed, the starter displays 0 and ignores space presses.
+
 ## Self-check
 
 Initial count is 0. Two separate presses give 2. Holding the third press gives 3; refreshing returns to 0.

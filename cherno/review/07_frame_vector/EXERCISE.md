@@ -6,6 +6,10 @@
 
 Reserve three slots in an empty vector. Append 16, 33, 17 while logging size and capacity, then copy the vector and change the middle element in the copy to 15.
 
+## What the starter does
+
+It prints `初始大小 0`.
+
 ## Self-check
 
 Sizes are 0, 1, 2, 3; capacity stays at its initial reserved value. Print `16 33 17` and `16 15 17`. Replace reserve with resize and predict the resulting six elements before running.

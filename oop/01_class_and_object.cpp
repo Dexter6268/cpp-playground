@@ -1,4 +1,5 @@
 // 第 1 课：类、对象和构造函数
+// 公开骨架起始状态：运行依次打印Alice: 85、Bob: 90。
 // 类描述对象有哪些数据和操作。用同一个类可以创建多个独立的对象。
 // 在 playground 根目录运行：
 // g++ -std=c++17 -Wall -Wextra -pedantic oop/01_class_and_object.cpp -o build/oop && ./build/oop

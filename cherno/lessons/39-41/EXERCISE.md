@@ -6,6 +6,10 @@
 
 Create a `Duration` from milliseconds and implement addition that returns a new value. Write `add_ms` to mutate the receiver and return `*this` by reference. Compare separate and chained calls. Try passing an integer to a Duration parameter with and without an `explicit` constructor.
 
+## What the starter does
+
+It builds and exits without output.
+
 ## Self-check
 
 8 + 12 gives 20 and preserves the operands. Adding 3 and 2 to the result gives 25. Explain why the two operations return different kinds of values.

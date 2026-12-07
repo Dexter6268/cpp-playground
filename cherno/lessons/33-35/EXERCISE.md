@@ -6,6 +6,10 @@
 
 Implement `Probe` with an initializer list for its constant ID and reading. Write const getters and try incrementing an ordinary count in `read()`, then make only that count `mutable`. Separately try assigning the constant ID in the constructor body.
 
+## What the starter does
+
+It builds and exits without output.
+
 ## Self-check
 
 For ID 7 and reading 23, two reads return `23 23`, the count reaches 2, and the ID remains 7. Explain both compiler diagnostics.

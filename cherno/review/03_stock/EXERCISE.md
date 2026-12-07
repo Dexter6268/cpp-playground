@@ -6,6 +6,10 @@
 
 Implement `take_one(int&)` to mutate positive stock and return success. Implement `try_take(int*)` to handle a missing item and reuse the reference version when the pointer is valid.
 
+## What the starter does
+
+It prints `初始库存 2`.
+
 ## Self-check
 
 Starting at 2, the two successful calls leave 1 and 0. A third call with the same address fails and leaves 0. A null call also fails. Explain the choice of reference and pointer.

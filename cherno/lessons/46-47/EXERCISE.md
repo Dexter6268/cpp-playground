@@ -6,6 +6,10 @@
 
 Give `Sample` a shared static copy count and a copy constructor that preserves the ID and increments the count. Write two loops that push four named samples, resetting or recording the count for each insertion. Reserve four slots only for the second vector. Repeat its loop with `emplace_back` taking the ID directly.
 
+## What the starter does
+
+It builds and exits without output.
+
 ## Self-check
 
 After reserve, size is zero and capacity is at least four. The reserved push loop copies once per insertion; the reserved emplace loop copies zero times. In an unreserved run, explain extra copies using the size before a growth. Use observed capacity rather than assuming a particular growth factor.

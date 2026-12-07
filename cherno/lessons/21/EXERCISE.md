@@ -6,6 +6,10 @@
 
 Define a helper called `label()` in each source file, returning 1 and 2 respectively. Call the first helper from `main` and the second from `report()`. Try linking, then give both helpers file-scope `static` while leaving `report` callable across files.
 
+## What the starter does
+
+It prints `0`.
+
 ## Self-check
 
 Both files compile with ordinary helper definitions but linking fails. With file-local helpers, the program prints 1 and 2. Explain which names need external linkage.

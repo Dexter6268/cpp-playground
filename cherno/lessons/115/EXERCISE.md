@@ -6,6 +6,10 @@
 
 Write `make_name()` returning `Ada` by value and a synchronous `print_now(const char*)`. Call it on `make_name().c_str()`. Mark where the temporary dies. For a deferred print, store an owning string and print in a later statement.
 
+## What the starter does
+
+It builds and exits without output.
+
 ## Self-check
 
 Both valid versions print `Ada`. Explain why saving only the first call's character pointer for later would leave a dangling pointer.

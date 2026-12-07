@@ -4,7 +4,11 @@
 
 ## Exercise
 
-Traverse the starter vector using begin, end, dereference, and prefix increment. Add a const iterator to the previous `IntList` using the owner and an index. Write dereference, increment, inequality, and const begin/end. Compare a hand-written loop and range-based for.
+Traverse the starter vector using begin, end, dereference, and prefix increment. Add a const iterator to the [`IntList` from lessons 91–92](../91-92/EXERCISE.md) using the owner and an index. Write dereference, increment, inequality, and const begin/end. Compare a hand-written loop and range-based for.
+
+## What the starter does
+
+It prints `期望访问 3 次`.
 
 ## Self-check
 

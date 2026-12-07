@@ -6,6 +6,10 @@
 
 Declare `int twice(int value)` in `twice.h`, implement it in `twice.cpp`, and print `twice(-3)` from `main.cpp`. Compile the two source files independently, then link both objects. Try linking just the caller.
 
+## What the starter does
+
+The two files compile and link, but the starter prints nothing. The deliberate link failure becomes observable after adding the call to `twice`.
+
 ## Self-check
 
 The correct build prints `-6`; linking just the caller fails. Explain why the included declaration did not supply the function body.

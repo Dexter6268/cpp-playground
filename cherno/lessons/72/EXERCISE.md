@@ -6,6 +6,10 @@
 
 Write a program that inserts three integers using `common.hpp`. Build normally and with a precompiled header. Compare GCC's `-H` traces, then add a fourth integer and rebuild only the caller.
 
+## What the starter does
+
+Both builds initially print `0` because the vector is empty. The commands also print GCC’s header trace.
+
 ## Self-check
 
 Both builds initially print 3, then 4. A trace entry marked `!` for `common.hpp.gch` confirms the precompiled header was used.

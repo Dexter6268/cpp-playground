@@ -6,6 +6,10 @@
 
 Derive `Download` and `Encode` from `Job`. Write `try_report(const Job*)` using `dynamic_cast<const Download*>`. Test a download, an encode job, a null pointer, and a download passed through an explicitly typed base pointer.
 
+## What the starter does
+
+It prints `待实现类型查询`.
+
 ## Self-check
 
 The results are `4 unavailable unavailable 4`. Explain why a valid `Job` can fail the downcast.

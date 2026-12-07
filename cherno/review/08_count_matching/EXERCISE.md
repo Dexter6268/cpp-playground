@@ -6,6 +6,10 @@
 
 Write a function template `count_matching(const std::vector<int>&, Predicate)` that counts entries for which the predicate returns true. Try a normal function for even values and two lambdas testing `value >= limit`, capturing by value and by reference.
 
+## What the starter does
+
+It prints `样本数 4`.
+
 ## Self-check
 
 For `8 12 12 21` there are three evens. Create both lambdas at 12, then change limit to 20. The value capture counts 3 and the reference capture counts 1. All predicates count zero on empty input.

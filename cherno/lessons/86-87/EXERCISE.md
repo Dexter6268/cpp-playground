@@ -6,6 +6,10 @@
 
 Write a local script that builds, runs, and checks stdout, returning failure on any mismatch. In the exercise, add an `fopen` success path that returns without closing the file. Use GCC's `-fanalyzer -Werror`, then add `fclose`. Change the expected output temporarily and run the same script in CI.
 
+## What the starter does
+
+It prints `ready`.
+
 ## Self-check
 
 The correct output is a single `ready`. The missing close and the wrong expected text should fail different checks. Both checks pass after restoring the correct version.

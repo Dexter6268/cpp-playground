@@ -6,6 +6,10 @@
 
 Count WAV filenames with `string::substr` and then with `string_view::substr`. Handle names shorter than the suffix. Measure both scans with `steady_clock` and draw the time intervals. Compare a short suffix and a longer substring, keeping the source strings alive.
 
+## What the starter does
+
+It prints `文件数 5`.
+
 ## Self-check
 
 Both scans find three matches in the sample and zero in an empty batch. Identify which extraction owns its result and which borrows.

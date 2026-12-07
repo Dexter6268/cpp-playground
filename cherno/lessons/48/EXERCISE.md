@@ -6,6 +6,10 @@
 
 Write `record_round(bool won)`, returning the longest winning streak so far. Start with ordinary local counters, then change their declarations so successive calls remember both the current and longest streak.
 
+## What the starter does
+
+It prints `循环内场数 6`.
+
 ## Self-check
 
 Win, win, loss, win, win, win, loss gives `1 2 2 2 2 3 3`. Explain which counter resets on a loss and whether `main` can access either counter directly.

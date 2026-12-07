@@ -6,6 +6,10 @@
 
 Implement move construction and assignment for a noncopyable `IntBuffer` holding `unique_ptr<int[]>` and a size. Expose `size()` and `data()`. Transfer A to B by construction, then B to an already populated C by assignment, then C back to A.
 
+## What the starter does
+
+It prints `待实现 IntBuffer`.
+
 ## Self-check
 
 The original address and values `4 5 6` survive every transfer. The moved-from size and pointer become zero and null each time. Which check fails if you default both moves?

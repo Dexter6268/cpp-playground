@@ -6,6 +6,10 @@
 
 Write `inspect` overloads taking `const std::string&` and `std::string&&`. Call them with a named string, a temporary, an explicit cast to an rvalue reference, and a named rvalue reference initialized by that cast. Only print overload labels in the functions.
 
+## What the starter does
+
+It prints `Ada`.
+
 ## Self-check
 
 The results are `borrow rvalue rvalue borrow`; the named string still holds `Ada`. Explain why the named reference expression selects the first overload.

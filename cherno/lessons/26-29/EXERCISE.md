@@ -6,6 +6,10 @@
 
 Add a derived shipping class with private rates. Group shipping costs 6 for the first two kilograms and 3 for each extra kilogram. Use the existing base-reference pricing function. Separately try instantiating the abstract base, accessing a private rate, and changing the override signature.
 
+## What the starter does
+
+It builds and exits without output.
+
 ## Self-check
 
 Group shipping costs 6, 6, and 9 for weights 1, 2, and 3. At 3 kg, normal, express, pickup, and group cost 11, 22, 0, and 9.

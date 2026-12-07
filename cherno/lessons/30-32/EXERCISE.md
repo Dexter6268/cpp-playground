@@ -6,6 +6,10 @@
 
 Inspect the characters and terminator of the array initialized from `"HUD"`. Change its first letter to M and the string copy's last letter to B. Also bind the literal to a `const char*` and see what happens if you try to assign through it.
 
+## What the starter does
+
+It prints `HUD HUD`.
+
 ## Self-check
 
 The array prints `MUD`, the copy prints `HUB`, and the literal stays `HUD`. The array has four character slots, the string length is three, and the terminator is at index 3.

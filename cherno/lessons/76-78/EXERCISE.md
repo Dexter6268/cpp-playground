@@ -6,6 +6,10 @@
 
 Search key-value pairs with a loop and return `optional<Setting>`. For a present entry, use `get_if<int>` on the variant. Separately store an integer in `any`, try pointer-form casts to int and string, then replace the value with a string.
 
+## What the starter does
+
+It prints `已准备 2 项配置`.
+
 ## Self-check
 
 Volume returns 0, theme has the wrong type, and fps is missing. Only the cast to the stored type succeeds. Which container declares all allowed types up front?

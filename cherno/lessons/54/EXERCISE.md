@@ -6,6 +6,10 @@
 
 Log construction and destruction of two samples. Make one a local object and own the other with a `unique_ptr` created in an inner scope. Inspect the addresses of the local object, pointer variable, and managed object. Move the declaration of the owner to the outer scope and compare destruction timing.
 
+## What the starter does
+
+It prints `outside`.
+
 ## Self-check
 
 The managed object is destroyed before `outside` when the owner is inner, and after it when the owner is outer. There are two destructions in both cases.

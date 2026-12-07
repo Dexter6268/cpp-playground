@@ -1,4 +1,5 @@
 // 第 4 课：继承
+// 公开骨架起始状态：运行依次打印Wangcai、Wangcai: woof。
 // Dog 是一种 Animal。public 继承让 Dog 可以使用 Animal 的公开方法。
 // Dog 构造函数用 Animal(name) 初始化对象中的基类部分。
 

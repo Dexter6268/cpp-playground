@@ -6,6 +6,10 @@
 
 Sum two integer batches serially and then with two `std::async` tasks launched using `std::launch::async`. Store both futures before calling `get()`. Move the first get before the second launch and draw both timelines.
 
+## What the starter does
+
+It prints `3 3`.
+
 ## Self-check
 
 The batches sum to 6 and 13; an empty batch sums to 0. Explain which wait prevents the second task from starting earlier.

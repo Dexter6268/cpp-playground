@@ -6,6 +6,10 @@
 
 Implement `FixedInts<N>` with a built-in array, indexing, and size. Implement `IntList` with only integer elements. First add insertion with spare capacity, then add allocation and copying when full. Start with capacity 1 and double when full. State the valid index range.
 
+## What the starter does
+
+It prints `待追加 5 个元素`.
+
 ## Self-check
 
 Read 4, 5, 6 back from the fixed array. Appending 4 through 8 to the growing list gives sizes 1 through 5 and capacities `1 2 4 4 8`. Verify insertion order.

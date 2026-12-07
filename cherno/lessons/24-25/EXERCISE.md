@@ -6,6 +6,10 @@
 
 Write constructor and destructor logs for `Recording`. Create A in an outer scope, B and C in an inner scope, then print `checkpoint`. Predict the order, then move C after the checkpoint and predict again.
 
+## What the starter does
+
+It prints `checkpoint`.
+
 ## Self-check
 
 The first sequence is `+A +B +C -C -B checkpoint -A`. In the second, B is destroyed before C is constructed, and A is still destroyed last.

@@ -6,6 +6,10 @@
 
 Register local GET `/status` returning 200 and `ready`. Exercise success, missing path, and stopped-server cases. Store successful response text by value in vector history and read it after the response dies. Save its index, force reallocation using `reserve(capacity() + 1)`, and read it again.
 
+## What the starter does
+
+The running starter server has no routes. Both sample paths initially return 404.
+
 ## Self-check
 
 The success case is `200 ready`, the missing route returns 404, and the stopped server reports a connection failure. History still yields `ready`; explain when an old reference to its element would have become invalid.

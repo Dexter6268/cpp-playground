@@ -6,6 +6,10 @@
 
 Add `Triangle` whose area is base times height divided by 2. Pass it to `show_area`. Temporarily remove `const` from the override and observe the diagnostic before restoring it.
 
+## What the starter does
+
+It prints `12`, then `12.5664`.
+
 ## Self-check
 
 The original figures give 12 and about 12.5664. A triangle with base 3 and height 4 gives 6.

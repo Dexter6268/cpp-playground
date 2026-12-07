@@ -6,6 +6,10 @@
 
 Write a function selecting `ready` for nonnegative IDs and `invalid` otherwise. First use if/else, then initialize the status with the conditional operator.
 
+## What the starter does
+
+It builds and exits without output.
+
 ## Self-check
 
 For −1, 0, and 3, both versions return `invalid`, `ready`, and `ready`.

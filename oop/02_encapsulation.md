@@ -6,6 +6,10 @@
 
 Add `bool withdraw(int amount)` to `BankAccount`. Only accept positive amounts that do not exceed the private balance. Try accessing `balance_` directly from `main` and then remove the invalid line.
 
+## What the starter does
+
+It prints `true`, then `false`, then `50`.
+
 ## Self-check
 
 The deposit example prints `true false 50`. Withdrawing 20 leaves 30. Withdrawing 31 or zero fails and preserves 30.

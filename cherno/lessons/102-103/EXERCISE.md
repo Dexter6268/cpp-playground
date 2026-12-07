@@ -6,6 +6,10 @@
 
 Locate the header, implementation, and caller. Implement an explicit conversion from milliseconds to seconds. Call it with `static_cast<double>`, then try an implicit initialization and restore the explicit call.
 
+## What the starter does
+
+It prints `测试时长为 1250 毫秒`.
+
 ## Self-check
 
 0 and 1250 milliseconds produce 0 and 1.25 seconds. `double seconds = duration;` is rejected. Keep the command that builds from an empty output directory.

@@ -6,6 +6,10 @@
 
 Sum the two rows serially, then launch one thread per row and give each a separate result slot. Read the results after both joins. Measure from before launch to after the joins, then sort by descending sum while preserving the row IDs.
 
+## What the starter does
+
+It prints `第一行的首项 3`.
+
 ## Self-check
 
 The sums are 6 and 13 in both versions. Sorted output is `1 13` followed by `0 6`. Identify which operations fall inside the timing window.

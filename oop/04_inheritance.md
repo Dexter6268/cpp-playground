@@ -6,6 +6,10 @@
 
 Derive `Cat` from `Animal`, initialize its base with the name, and add `meow()` using the inherited getter.
 
+## What the starter does
+
+It prints `Wangcai`, then `Wangcai: woof`.
+
 ## Self-check
 
 The dog example prints `Wangcai` and `Wangcai: woof`. A cat named Mimi exposes the inherited name and prints `Mimi: meow`.

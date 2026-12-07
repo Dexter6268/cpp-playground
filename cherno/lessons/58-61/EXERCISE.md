@@ -6,6 +6,10 @@
 
 Define `audio::keep` for even values and `video::keep` for values above 12. Write a counting loop taking a function pointer. Try a lambda capturing a threshold of 18, then make the callback parameter a template parameter to support all three. Import both `keep` names in a local block to see the ambiguity, then restore qualification.
 
+## What the starter does
+
+It prints `样本数 4`.
+
 ## Self-check
 
 For 8, 12, 15, 20 the counts are 3, 2, and 1. Explain why the capturing lambda could not be passed to the function-pointer version.

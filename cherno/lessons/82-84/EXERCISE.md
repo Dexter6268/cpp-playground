@@ -6,6 +6,10 @@
 
 Implement a singleton `Stats::instance()` as a function-local static. Add successful allocation and non-null deallocation counts to the starter hooks. Check one direct allocation and release, then measure fresh strings of lengths 3, 32, and 256. Record counts before printing.
 
+## What the starter does
+
+It prints `待测长度数 3`.
+
 ## Self-check
 
 Both calls to `instance()` give the same address. The direct test adds one of each event. Check that allocations and releases balance after destruction, and report the first tested length that allocates on your system.

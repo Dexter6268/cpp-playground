@@ -6,6 +6,10 @@
 
 Predict the possible results of `emit(next(), next())`. Run it, then store the calls in separate statements and pass the saved values. Swap the statements and test again before restoring the intended order.
 
+## What the starter does
+
+The starter runs the original expression. Its output may be `1 2` or `2 1`.
+
 ## Self-check
 
 C++17 permits `1 2` or `2 1` for the original. The corrected sequenced version always prints `1 2`. A single observation does not establish a language guarantee.

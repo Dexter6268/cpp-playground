@@ -6,6 +6,10 @@
 
 Log `+ID` from the constructor and `-ID` from the destructor. Create A outside a block and B and C inside it, then print `checkpoint`. Predict the logs before running each version.
 
+## What the starter does
+
+It prints `checkpoint`.
+
 ## Self-check
 
 The original gives `+A +B +C -C -B checkpoint -A`. Move C after the inner block but before the checkpoint to get `+A +B -B +C checkpoint -C -A`.

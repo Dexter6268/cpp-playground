@@ -4,7 +4,11 @@
 
 ## Exercise
 
-Reuse the review exercise's `IntBuffer` interface. Record the source address, move-construct a destination, then move-assign into another object that already owns an array. Log both operations and reason about which allocation gets released.
+Use the interface and empty-state contract in [review exercise 11](../../review/11_int_buffer/EXERCISE.md). Start with its declarations and ownership model, then implement the move operations here. Record the source address, move-construct a destination, then move-assign into another object that already owns an array. Log both operations and reason about which allocation gets released.
+
+## What the starter does
+
+It prints `待移交 3 个整数`.
 
 ## Self-check
 

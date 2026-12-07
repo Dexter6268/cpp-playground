@@ -6,6 +6,10 @@
 
 Inspect the preprocessed file and find `main`. Compile the two translation units separately, then link. Misspell the function call and compile only `main.cpp`; restore it, then link only `main.o` before trying both object files.
 
+## What the starter does
+
+It prints `42`.
+
 ## Self-check
 
 The correct program prints `42`. The misspelling fails at compilation, and the missing object file fails at linking. Explain why the function call still compiled in the latter case.

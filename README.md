@@ -16,14 +16,26 @@ A collection of C++ exercises with starter code, instructions, expected results,
 | [The Cherno review exercises](cherno/review/README.md) | 12 exercises, from building a multi-file program to generating a frame-time report |
 | [Object-oriented programming](oop/README.md) | Five introductory examples and three projects, with some examples in both C++ and Python |
 
-## Getting started
+## Your first exercise
 
-Install a compiler that supports C++17. From the repository root, you can build the first OOP example with GCC:
+Start with [lessons 01–04](cherno/lessons/01-04/EXERCISE.md). Watch the setup video for your operating system and install a C++17 compiler.
+
+On Linux, use Bash with `g++`. On macOS, use Terminal with `clang++` in place of `g++`. On Windows, use the matching Visual Studio video to build and run the same source in a C++ Console App, or use the Linux commands in WSL with GCC installed. The commands below assume Bash, Git, and GCC. If you downloaded a ZIP, open its extracted folder and skip the first two lines.
 
 ```bash
-mkdir -p build
-g++ -std=c++17 -Wall -Wextra -pedantic oop/01_class_and_object.cpp -o build/oop-01
-./build/oop-01
+git clone https://github.com/Dexter6268/cpp-playground.git
+cd cpp-playground
+mkdir -p build/cherno/lessons/01-04
+g++ -std=c++17 -Wall -Wextra -pedantic cherno/lessons/01-04/main.cpp -o build/cherno/lessons/01-04/app
+./build/cherno/lessons/01-04/app
 ```
 
-Use the commands in each exercise for multi-file builds and for exercises that need desktop, Web, HTTP, or newer standard-library dependencies.
+The starter prints `hello`. Change it to `ready`, rebuild, and finish the experiment in the exercise page. For later exercises, use their own build commands. Multi-file, desktop, Web, and HTTP exercises list any additional steps and dependencies.
+
+## Repository checks
+
+On a fresh checkout of the public starters with Git, Python 3, and GCC on Linux, run `python3 scripts/check_repository.py` from the repository root. GitHub Actions runs the same checks on the public starters.
+
+## License and credits
+
+Original code is [MIT-licensed](LICENSE) and original written material is [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). See [Credits and reuse](CREDITS.md) for attribution and third-party sources.

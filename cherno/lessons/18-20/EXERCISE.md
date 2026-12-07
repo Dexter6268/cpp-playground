@@ -6,6 +6,10 @@
 
 Implement `ScoreBoard` with a private total and public `add(ScoreEvent)` and `total()` methods. Accept only positive points. Send events only to one of two instances. Temporarily change `ScoreEvent` from `struct` to `class`, then try declaring its field public.
 
+## What the starter does
+
+It builds and exits without output.
+
 ## Self-check
 
 Events 3, −2, and 4 leave totals of 7 and 0. Explain how the default access affects initialization and which fields the scoreboard protects.

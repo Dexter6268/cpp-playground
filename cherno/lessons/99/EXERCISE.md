@@ -6,6 +6,10 @@
 
 Run the existing window and locate the per-frame ImGui calls. Add increment and reset buttons. Temporarily put the counter inside the drawing loop and compare, then restore persistent state. Test holding the button.
 
+## What the starter does
+
+Once the desktop dependencies are installed, the starter window displays 0 with no buttons.
+
 ## Self-check
 
 Start at 0, click increment three times, and verify 3 survives resizing and waiting. Reset returns to 0. Describe the difference between a click event and drawing a frame.

@@ -6,6 +6,10 @@
 
 Read frame times until EOF or −1. Skip other negative inputs without breaking a streak. Count valid frames, frames strictly above 16 ms, and the longest consecutive run of slow frames.
 
+## What the starter does
+
+It builds and exits without output.
+
 ## Self-check
 
 Inputs `16 17 -2 0 -1 99`, `17 -3 18` followed by EOF, and empty input produce `3 1 1`, `2 2 2`, and `0 0 0` respectively.

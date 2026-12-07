@@ -6,6 +6,10 @@
 
 Log construction and destruction of `Job` and `Download` and own the derived instance through `unique_ptr<Job>` with a virtual base destructor. Report three tasks through a borrowed base reference and compare integer division with casting before division. Try a conditional breakpoint for task 2 and a logging breakpoint that continues.
 
+## What the starter does
+
+It prints `任务 1`, then `任务 2`, then `任务 3`.
+
 ## Self-check
 
 Task 2 reports 0.25. The conditional breakpoint stops only on 2 and the logging breakpoint records 1, 2, 3. Destruction runs Download before Job. Explain who owns the object and how long the reference is valid.

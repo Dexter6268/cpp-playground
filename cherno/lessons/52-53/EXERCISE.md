@@ -6,6 +6,10 @@
 
 Write a function accepting a const reference to `vector<int>`. Find the minimum and maximum with a loop and return them through output references. Then return a pair and finally make the function a template. Assume nonempty input.
 
+## What the starter does
+
+It prints `样本数 3`.
+
 ## Self-check
 
 For `{7, -2, 7}`, return −2 and 7. A single `2.5` gives two equal endpoints. Also test an all-negative set.

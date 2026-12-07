@@ -6,6 +6,10 @@
 
 Log construction and destruction of recordings. Make recording 3 a local object and allocate recording 4 with `new`. Delete recording 4 before printing `stop`, then move only the delete after the message and test again.
 
+## What the starter does
+
+It prints `stop`.
+
 ## Self-check
 
 `+3 +4 -4 stop -3` on the first run. Only `-4` and `stop` exchange places on the second.

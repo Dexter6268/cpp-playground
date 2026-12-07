@@ -6,6 +6,10 @@
 
 Complete or run the unique-ownership checks for moving the 42-level save from `quick` to `manual`. Log one copy construction to make an independent backup, then edit its level. Compare `p->level` and `(*p).level`. Finish the two-window cache using owning `shared_ptr` values and a non-owning `weak_ptr` cache.
 
+## What the starter does
+
+The executable builds, then intentionally stops at the preview check with exit status 1 until the preview is implemented.
+
 ## Self-check
 
 Transfer preserves the saved object's address. The backup changes to 7 while the original stays at 42. Two open windows share one address; reopening after both close increases the load count to two.

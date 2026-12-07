@@ -16,14 +16,26 @@ The Cherno 是程序员 Yan Chernikov 在 YouTube 上使用的名字。他制作
 | [The Cherno 阶段与总体复习](cherno/review/README.zh-CN.md) | 12 道复习题，从分文件构建到综合帧耗时报告 |
 | [面向对象编程（OOP）](oop/README.zh-CN.md) | 5 个入门示例和 3 个综合练习，包含 C++ 与 Python 对照示例 |
 
-## 开始练习
+## 跑通第一题
 
-安装支持 C++17 的编译器。下面用 GCC 构建 OOP 的第一题。其余练习请按题面给出的命令构建，多文件题目需一起编译。
+从[第 01–04 课](cherno/lessons/01-04/main.cpp)开始。先看与你的操作系统相符的安装视频，准备支持 C++17 的编译器。
+
+Linux 使用 Bash 和 `g++`。macOS 可以在终端用 `clang++` 替换 `g++`。Windows 可以跟着安装视频在 Visual Studio 的 C++ 控制台项目中编译运行同一个源文件，也可以在装有 GCC 的 WSL 中执行 Linux 命令。下面以 Bash、Git 和 GCC 为例。若已下载 ZIP，解压并打开仓库目录，跳过前两行。
 
 ```bash
-mkdir -p build
-g++ -std=c++17 -Wall -Wextra -pedantic oop/01_class_and_object.cpp -o build/oop-01
-./build/oop-01
+git clone https://github.com/Dexter6268/cpp-playground.git
+cd cpp-playground
+mkdir -p build/cherno/lessons/01-04
+g++ -std=c++17 -Wall -Wextra -pedantic cherno/lessons/01-04/main.cpp -o build/cherno/lessons/01-04/app
+./build/cherno/lessons/01-04/app
 ```
 
-桌面、Web、HTTP 和较新标准库的实验在题面中列出额外依赖和版本要求。
+骨架会打印 `hello`。把它改成 `ready`，重新编译，再按题面完成后续实验。之后每道题都用自己的构建命令，多源文件、桌面、Web 和 HTTP 题目会列出额外步骤和依赖。
+
+## 仓库检查
+
+在装有 Git、Python 3 和 GCC 的 Linux 环境中，检出公开的初始题目后，可以从仓库根目录运行 `python3 scripts/check_repository.py`。GitHub Actions 对公开题目运行同样的检查。
+
+## 许可与来源
+
+原创代码采用 [MIT](LICENSE)，原创文字采用 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.zh-hans)。署名方式及第三方资料见[来源与复用](CREDITS.zh-CN.md)。

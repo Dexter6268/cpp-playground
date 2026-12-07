@@ -4,7 +4,11 @@
 
 ## Exercise
 
-Measure appending 0 through 99,999 to a fresh vector, with and without prior reservation. Compute a 64-bit checksum after timing. Read the returned pair first by member name and then by structured binding. Alternate the modes at least three times and compare median timings under the same optimization flags.
+Revisit the [vector growth exercise](../46-47/EXERCISE.md). Measure appending 0 through 99,999 to a fresh vector, with and without prior reservation. Compute a 64-bit checksum after timing. Read the returned pair first by member name and then by structured binding. Alternate the modes at least three times and compare median timings under the same optimization flags.
+
+## What the starter does
+
+The placeholder result prints `0 us 0`. Neither value comes from a measurement yet.
 
 ## Self-check
 

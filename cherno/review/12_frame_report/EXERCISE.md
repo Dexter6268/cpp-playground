@@ -6,6 +6,10 @@
 
 Read whitespace-delimited commands from stdin. `add SCENE MS` appends a nonnegative sample and prints `ok`, or prints `invalid` and discards a negative sample. `last SCENE` prints the last value. `report SCENE` prints the valid count, slow count (strictly above 16 ms), and longest slow streak. Missing scenes give `missing` for either query; `quit` and EOF end input without a response.
 
+## What the starter does
+
+The starter can read the sample input but prints nothing. The output comparison is expected to fail until command handling is implemented.
+
 ## Self-check
 
 Use the supplied sample and expected output to verify interleaved scenes. Add a sample of your own with three slow frames and a longest streak of one; record input and output in a comment.

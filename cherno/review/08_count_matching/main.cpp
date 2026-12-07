@@ -1,6 +1,10 @@
 /*
 阶段题 08 · 同一批采样，更换统计条件
 
+公开骨架起始状态
+
+运行依次打印样本数 4。
+
 题目要求与自测
 
 写函数模板 `count_matching(const std::vector<int>& values, Predicate matches)`，其中 `Predicate` 是模板类型参数。函数遍历采样，每次用 `matches(value)` 判断是否计数。先传一个普通函数，统计偶数。再创建两个 Lambda，都判断 `value >= limit`，一个按值捕获 `limit`，一个按引用捕获它。

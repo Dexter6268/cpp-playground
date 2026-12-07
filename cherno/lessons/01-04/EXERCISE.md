@@ -6,6 +6,10 @@
 
 Set up the compiler for your platform and build the starter program. Locate the source and executable. Change the output to `ready`, rebuild, then edit it to `ready 2` and run the existing executable before rebuilding again.
 
+## What the starter does
+
+It prints `hello`.
+
 ## Self-check
 
 The old executable still prints `ready`. After rebuilding it prints a single line, `ready 2`. Explain what saving the source changes and what rebuilding changes.

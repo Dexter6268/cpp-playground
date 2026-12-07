@@ -6,6 +6,10 @@
 
 Choose three options for a small tool. For the sample player, use bits 0, 1, and 2 for subtitles, loop, and mute. Build unsigned masks by shifting and write set, query, toggle, and clear operations. Predict each binary state first.
 
+## What the starter does
+
+It prints `初始掩码 0`.
+
 ## Self-check
 
 Starting from zero, enable subtitles and mute, toggle loop, clear mute, then toggle loop again. The recorded masks are `5 7 3 1`. Explain how clearing one bit preserves the others.

@@ -6,6 +6,10 @@
 
 Parse decimal volume percentages using `variant<int, Error>` in C++17. Check the entire string for syntax and handle overflow while checking the 0–100 range. Format one log line per input. If supported, compare C++23 `expected` and `println` using the same inputs.
 
+## What the starter does
+
+It prints `待解析 7 项`.
+
 ## Self-check
 
 `0`, `100`, `101`, `7x`, and empty input yield `volume=0`, `volume=100`, `error=range`, `error=syntax`, and `error=syntax`. A very long integer is a range error; adding a final letter makes it a syntax error.

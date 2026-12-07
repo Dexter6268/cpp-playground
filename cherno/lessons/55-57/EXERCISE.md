@@ -6,6 +6,10 @@
 
 Sum a `std::array` with a loop. Spell out the return type of `size()`, then use `auto`. Add a fourth value and check the loop. Use `#ifdef TRACE` to control a first-element diagnostic on stderr; build once with `-DTRACE` and once without.
 
+## What the starter does
+
+It builds and exits without output.
+
 ## Self-check
 
 Values 7, −2, 7 print `3 12`; adding 3 gives `4 15`. Standard output is identical across build modes for the same data.

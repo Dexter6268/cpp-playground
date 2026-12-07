@@ -6,6 +6,10 @@
 
 Implement a single-threaded registry owning tasks through `shared_ptr`. A callback logs start, unregisters itself, then logs finish. Copy an owning pointer before dispatch, release any setup owner before the call, and observe through a `weak_ptr`.
 
+## What the starter does
+
+It prints `观察者可用 1`, then `destroy`.
+
 ## Self-check
 
 The sequence is `start unregister finish destroy`, with one destruction. After dispatch the registry is empty, lock fails, and another dispatch adds no log entries.

@@ -6,6 +6,10 @@
 
 Convert `1.25f` to an integer, then use `memcpy` to examine its bytes and restore the float. Make a union with integer and float members, compare their addresses, then add a tag. Write setters and read only the active member indicated by the tag.
 
+## What the starter does
+
+It prints `存储所需字节数 4`.
+
 ## Self-check
 
 Conversion gives 1; the byte round trip gives 1.25. The byte count is `sizeof(float)`. After storing 7 then 1.25, print `int 7` and `float 1.25`.

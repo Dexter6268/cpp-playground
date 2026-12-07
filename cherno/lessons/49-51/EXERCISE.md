@@ -6,6 +6,10 @@
 
 Implement `total` and call it through the shared header. Build both static and shared libraries and link each to the same caller. Inspect dependencies with `ldd`. Add one to the implementation's result and rebuild only the two libraries before running the old executables.
 
+## What the starter does
+
+The caller compiles without calling `total`. Both executables are silent. After linking a real call, compare the two dependency lists.
+
 ## Self-check
 
 Initially both print 7. After replacing the libraries, the static executable still prints 7 and the shared executable prints 8. Relinking the static version makes it print 8 too. Restore the original addition.

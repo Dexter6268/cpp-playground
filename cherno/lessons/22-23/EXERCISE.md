@@ -6,6 +6,10 @@
 
 Implement `Logger` with an instance message count and a shared static error count. Define and initialize the shared member in `logger.cpp`. Classify incoming messages with `Level` and inspect the shared count through the class and through an instance.
 
+## What the starter does
+
+It builds and exits without output.
+
 ## Self-check
 
 A receives `Info`, `Error`; B receives `Error`. Their counts are 2 and 1, and the shared error count is 2.

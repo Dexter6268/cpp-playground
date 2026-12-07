@@ -6,6 +6,10 @@
 
 Store width and height as integers, then compute their product. Move the calculation into `pixels`: declare it in `pixels.h`, define it in `pixels.cpp`, and call it from `main.cpp`. Rename a parameter in the definition and see whether the header must change.
 
+## What the starter does
+
+It prints the two input dimensions, `7 4`.
+
 ## Self-check
 
 Width 7 and height 4 give 28; width 0 and height 4 give 0. Explain what the caller needs to know about the function.

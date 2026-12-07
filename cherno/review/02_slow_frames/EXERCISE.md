@@ -6,6 +6,10 @@
 
 Read integers until −1 or EOF. Ignore other negative inputs without interrupting the streak. Treat valid times above 16 ms as slow. Print the valid count, slow count, and longest slow streak.
 
+## What the starter does
+
+It prints `0 0 0`.
+
 ## Self-check
 
 Input `16 24 -2 18 0 30 -1 99` gives `5 3 2`; `20 21 22` followed by EOF gives `3 3 3`; `-1` gives `0 0 0`.

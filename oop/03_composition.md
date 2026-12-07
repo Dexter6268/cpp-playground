@@ -6,6 +6,10 @@
 
 Add `stop()` to `Engine` and `Car`. Have the car delegate stopping to its own engine. The commented Python starter shows the same ownership relationship.
 
+## What the starter does
+
+It prints `true false`.
+
 ## Self-check
 
 Starting the first car gives `true false` for the two cars. Stopping it gives `false false`.

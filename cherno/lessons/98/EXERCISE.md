@@ -6,6 +6,10 @@
 
 Watch the assignment requirements around 3:30 before implementing. Map the final letter to one of 26 slots. Probe forward, wrapping at the end, and add empty, occupied, and deleted states. Search past deleted entries, and check for duplicates before reusing a deleted slot. Limit probing to 26 steps.
 
+## What the starter does
+
+It prints `空槽数量 26`.
+
 ## Self-check
 
 Insert `buzz` and `jazz`, reject duplicate growth, delete `buzz`, and still find `jazz`. Reinserting it still leaves one item. Filling all slots makes insertion of a new word fail and return.
