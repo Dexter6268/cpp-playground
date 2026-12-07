@@ -23,7 +23,3 @@ g++ -std=c++17 -Wall -Wextra -pedantic oop/01_class_and_object.cpp -o build/oop-
 ```
 
 桌面、Web、HTTP 和较新标准库的实验在题面中列出额外依赖和版本要求。
-
-## 分支
-
-GitHub 上的 `main` 提供题面、教学示例和待补全的骨架。开始练习时，可以在自己的本地副本中创建分支。仓库维护者的进度保存在本地 `zcy`。

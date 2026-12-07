@@ -23,7 +23,3 @@ g++ -std=c++17 -Wall -Wextra -pedantic oop/01_class_and_object.cpp -o build/oop-
 ```
 
 Use the commands in each exercise for multi-file builds and for exercises that need desktop, Web, HTTP, or newer standard-library dependencies.
-
-## Branches
-
-GitHub hosts `main` with exercise prompts, teaching examples, and starter code. Create a local branch to work through the exercises. The maintainer saves personal progress on a local branch named `zcy`.
