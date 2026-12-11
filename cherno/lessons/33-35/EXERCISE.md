@@ -1,12 +1,12 @@
 # 33–35 · Count reads from a const object
 
-[Starter code and 中文题面](main.cpp)
+[中文题面](EXERCISE.zh-CN.md) · [Starter code](main.cpp)
 
 ## Exercise
 
 Implement `Probe` with an initializer list for its constant ID and reading. Write const getters and try incrementing an ordinary count in `read()`, then make only that count `mutable`. Separately try assigning the constant ID in the constructor body.
 
-## What the starter does
+## What the public starter does
 
 It builds and exits without output.
 

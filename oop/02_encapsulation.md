@@ -1,12 +1,12 @@
 # 02 Encapsulation
 
-[Starter code and 中文题面](02_encapsulation.cpp)
+[中文题面](02_encapsulation.zh-CN.md) · [Starter code](02_encapsulation.cpp)
 
 ## Exercise
 
 Add `bool withdraw(int amount)` to `BankAccount`. Only accept positive amounts that do not exceed the private balance. Try accessing `balance_` directly from `main` and then remove the invalid line.
 
-## What the starter does
+## What the public starter does
 
 It prints `true`, then `false`, then `50`.
 

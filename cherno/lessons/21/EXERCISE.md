@@ -1,12 +1,12 @@
 # 21 · Give two source files helpers with the same name
 
-[Starter code and 中文题面](main.cpp)
+[中文题面](EXERCISE.zh-CN.md) · [Starter code](main.cpp)
 
 ## Exercise
 
 Define a helper called `label()` in each source file, returning 1 and 2 respectively. Call the first helper from `main` and the second from `report()`. Try linking, then give both helpers file-scope `static` while leaving `report` callable across files.
 
-## What the starter does
+## What the public starter does
 
 It prints `0`.
 

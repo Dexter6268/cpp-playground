@@ -1,12 +1,12 @@
 # 26–29 · Add a shipping option to the existing pricing interface
 
-[Starter code and 中文题面](main.cpp)
+[中文题面](EXERCISE.zh-CN.md) · [Starter code](main.cpp)
 
 ## Exercise
 
 Add a derived shipping class with private rates. Group shipping costs 6 for the first two kilograms and 3 for each extra kilogram. Use the existing base-reference pricing function. Separately try instantiating the abstract base, accessing a private rate, and changing the override signature.
 
-## What the starter does
+## What the public starter does
 
 It builds and exits without output.
 

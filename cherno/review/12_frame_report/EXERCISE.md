@@ -1,18 +1,20 @@
 # 12 · Generate a frame-time report for a playtest
 
-[Starter code and 中文题面](main.cpp)
+[中文题面](EXERCISE.zh-CN.md) · [Starter code](main.cpp)
 
 ## Exercise
 
 Read whitespace-delimited commands from stdin. `add SCENE MS` appends a nonnegative sample and prints `ok`, or prints `invalid` and discards a negative sample. `last SCENE` prints the last value. `report SCENE` prints the valid count, slow count (strictly above 16 ms), and longest slow streak. Missing scenes give `missing` for either query; `quit` and EOF end input without a response.
 
-## What the starter does
+First implement `add` and `report` for one scene. Add a map for multiple scenes, then implement `last`. Revisit [slow frames](../02_slow_frames/EXERCISE.md), [frame vectors](../07_frame_vector/EXERCISE.md), [counting with a predicate](../08_count_matching/EXERCISE.md), and [the last sample](../10_last_sample/EXERCISE.md).
+
+## What the public starter does
 
 The starter can read the sample input but prints nothing. The output comparison is expected to fail until command handling is implemented.
 
 ## Self-check
 
-Use the supplied sample and expected output to verify interleaved scenes. Add a sample of your own with three slow frames and a longest streak of one; record input and output in a comment.
+Use the supplied [sample input](sample.in) and [expected output](expected.txt) to verify interleaved scenes. Add a sample of your own with three slow frames and a longest streak of one; record input and output in a comment.
 
 ## Build and run
 

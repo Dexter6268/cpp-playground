@@ -1,14 +1,14 @@
 # 52–53 · Return two endpoints from one function
 
-[Starter code and 中文题面](main.cpp)
+[中文题面](EXERCISE.zh-CN.md) · [Starter code](main.cpp)
 
 ## Exercise
 
 Write a function accepting a const reference to `vector<int>`. Find the minimum and maximum with a loop and return them through output references. Then return a pair and finally make the function a template. Assume nonempty input.
 
-## What the starter does
+## What the public starter does
 
-It prints `样本数 3`.
+It prints `Sample count: 3`.
 
 ## Self-check
 
@@ -20,7 +20,7 @@ Run these commands from the repository root in Bash.
 
 ```bash
 mkdir -p build/cherno/lessons/52-53
-g++ -std=c++17 -Wall -Wextra -pedantic cherno/lessons/52-53/main.cpp -o build/cherno/lessons/52-53/app && build/cherno/lessons/52-53/app
+g++ -std=c++17 -DCPP_PLAYGROUND_ENGLISH -Wall -Wextra -pedantic cherno/lessons/52-53/main.cpp -o build/cherno/lessons/52-53/app && build/cherno/lessons/52-53/app
 ```
 
 ## Lesson videos

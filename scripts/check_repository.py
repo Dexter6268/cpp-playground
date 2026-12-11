@@ -14,7 +14,8 @@ MARKDOWN_LINK = re.compile(r"\]\(([^()]+)\)")
 
 def check_links():
     paths = subprocess.check_output(
-        ["git", "ls-files", "-z", "--", "*.md"], cwd=ROOT
+        ["git", "ls-files", "--cached", "--others", "--exclude-standard", "-z", "--", "*.md"],
+        cwd=ROOT,
     ).decode().split("\0")
     missing = []
     for filename in filter(None, paths):
@@ -76,6 +77,10 @@ def check_starters(build_dir):
     ownership = build_dir / "ownership-starter"
     build(ownership, "cherno/review/06_ownership/main.cpp")
     check_run(ownership, status=1, diagnostic="借看失败")
+
+    english_ownership = build_dir / "ownership-starter-en"
+    build(english_ownership, "-DCPP_PLAYGROUND_ENGLISH", "cherno/review/06_ownership/main.cpp")
+    check_run(english_ownership, status=1, diagnostic="Clip preview failed")
 
     frame_report = build_dir / "frame-report-starter"
     build(frame_report, "cherno/review/12_frame_report/main.cpp")

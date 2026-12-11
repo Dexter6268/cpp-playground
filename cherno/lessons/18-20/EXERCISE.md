@@ -1,12 +1,12 @@
 # 18–20 · Keep separate scores on two scoreboards
 
-[Starter code and 中文题面](main.cpp)
+[中文题面](EXERCISE.zh-CN.md) · [Starter code](main.cpp)
 
 ## Exercise
 
 Implement `ScoreBoard` with a private total and public `add(ScoreEvent)` and `total()` methods. Accept only positive points. Send events only to one of two instances. Temporarily change `ScoreEvent` from `struct` to `class`, then try declaring its field public.
 
-## What the starter does
+## What the public starter does
 
 It builds and exits without output.
 

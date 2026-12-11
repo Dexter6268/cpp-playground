@@ -1,14 +1,14 @@
 # 73 · Does a task expose download progress?
 
-[Starter code and 中文题面](main.cpp)
+[中文题面](EXERCISE.zh-CN.md) · [Starter code](main.cpp)
 
 ## Exercise
 
 Derive `Download` and `Encode` from `Job`. Write `try_report(const Job*)` using `dynamic_cast<const Download*>`. Test a download, an encode job, a null pointer, and a download passed through an explicitly typed base pointer.
 
-## What the starter does
+## What the public starter does
 
-It prints `待实现类型查询`.
+It prints `Type query pending`.
 
 ## Self-check
 
@@ -20,7 +20,7 @@ Run these commands from the repository root in Bash.
 
 ```bash
 mkdir -p build/cherno/lessons/73
-g++ -std=c++17 -Wall -Wextra -pedantic cherno/lessons/73/main.cpp -o build/cherno/lessons/73/app && build/cherno/lessons/73/app
+g++ -std=c++17 -DCPP_PLAYGROUND_ENGLISH -Wall -Wextra -pedantic cherno/lessons/73/main.cpp -o build/cherno/lessons/73/app && build/cherno/lessons/73/app
 ```
 
 ## Lesson videos

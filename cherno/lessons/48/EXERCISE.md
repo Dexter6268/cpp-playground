@@ -1,14 +1,14 @@
 # 48 · Let a function remember the longest winning streak
 
-[Starter code and 中文题面](main.cpp)
+[中文题面](EXERCISE.zh-CN.md) · [Starter code](main.cpp)
 
 ## Exercise
 
 Write `record_round(bool won)`, returning the longest winning streak so far. Start with ordinary local counters, then change their declarations so successive calls remember both the current and longest streak.
 
-## What the starter does
+## What the public starter does
 
-It prints `循环内场数 6`.
+It prints `Rounds inside the loop: 6`.
 
 ## Self-check
 
@@ -20,7 +20,7 @@ Run these commands from the repository root in Bash.
 
 ```bash
 mkdir -p build/cherno/lessons/48
-g++ -std=c++17 -Wall -Wextra -pedantic cherno/lessons/48/main.cpp -o build/cherno/lessons/48/app && build/cherno/lessons/48/app
+g++ -std=c++17 -DCPP_PLAYGROUND_ENGLISH -Wall -Wextra -pedantic cherno/lessons/48/main.cpp -o build/cherno/lessons/48/app && build/cherno/lessons/48/app
 ```
 
 ## Lesson videos

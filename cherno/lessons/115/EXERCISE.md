@@ -1,12 +1,12 @@
 # 115 · Does a temporary string survive until the next print?
 
-[Starter code and 中文题面](main.cpp)
+[中文题面](EXERCISE.zh-CN.md) · [Starter code](main.cpp)
 
 ## Exercise
 
 Write `make_name()` returning `Ada` by value and a synchronous `print_now(const char*)`. Call it on `make_name().c_str()`. Mark where the temporary dies. For a deferred print, store an owning string and print in a later statement.
 
-## What the starter does
+## What the public starter does
 
 It builds and exits without output.
 

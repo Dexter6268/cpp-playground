@@ -1,12 +1,12 @@
 # 06 Library lending
 
-[Starter code and 中文题面](06_review_library.cpp)
+[中文题面](06_review_library.zh-CN.md) · [Starter code](06_review_library.cpp)
 
 ## Exercise
 
 Model each book's name and independent loan state. A library owns multiple books and offers borrow and return by unique title. Use public methods to enforce each book's rules.
 
-## What the starter does
+## What the public starter does
 
 It builds and exits without output.
 

@@ -1,12 +1,12 @@
 # 16–17 · Update the same stock count through a pointer and a reference
 
-[Starter code and 中文题面](main.cpp)
+[中文题面](EXERCISE.zh-CN.md) · [Starter code](main.cpp)
 
 ## Exercise
 
 Write `take_one(int&)` to decrement positive stock and report success. Write `try_take(int*)` to reject a null pointer and otherwise call the first function. Compare the address of the caller's stock with the address of the reference parameter.
 
-## What the starter does
+## What the public starter does
 
 The stub functions return false for all four calls, so it prints `0 0 0 0` and stock remains 2.
 

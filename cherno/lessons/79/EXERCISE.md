@@ -1,12 +1,12 @@
 # 79 · Start both tasks before waiting for their results
 
-[Starter code and 中文题面](main.cpp)
+[中文题面](EXERCISE.zh-CN.md) · [Starter code](main.cpp)
 
 ## Exercise
 
 Sum two integer batches serially and then with two `std::async` tasks launched using `std::launch::async`. Store both futures before calling `get()`. Move the first get before the second launch and draw both timelines.
 
-## What the starter does
+## What the public starter does
 
 It prints `3 3`.
 

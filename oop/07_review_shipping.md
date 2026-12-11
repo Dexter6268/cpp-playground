@@ -1,12 +1,12 @@
 # 07 Shipping costs
 
-[Starter code and 中文题面](07_review_shipping.cpp)
+[中文题面](07_review_shipping.zh-CN.md) · [Starter code](07_review_shipping.cpp)
 
 ## Exercise
 
 Accept positive whole kilograms and use integer currency amounts. Normal shipping costs `5 + 2 * weight`; express costs `10 + 4 * weight`. Write a pricing function that takes a const base-class reference. Add free pickup using the same interface.
 
-## What the starter does
+## What the public starter does
 
 It builds and exits without output.
 

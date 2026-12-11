@@ -1,12 +1,12 @@
 # 14–15 · Read frame times and count consecutive slow frames
 
-[Starter code and 中文题面](main.cpp)
+[中文题面](EXERCISE.zh-CN.md) · [Starter code](main.cpp)
 
 ## Exercise
 
 Read frame times until EOF or −1. Skip other negative inputs without breaking a streak. Count valid frames, frames strictly above 16 ms, and the longest consecutive run of slow frames.
 
-## What the starter does
+## What the public starter does
 
 It builds and exits without output.
 

@@ -1,12 +1,12 @@
 # 11–13 · Check the slow-frame threshold with a breakpoint
 
-[Starter code and 中文题面](main.cpp)
+[中文题面](EXERCISE.zh-CN.md) · [Starter code](main.cpp)
 
 ## Exercise
 
 A slow frame takes strictly more than 16 ms. Build with debug information, set a breakpoint, and step through the incorrect boundary check. Fix it, add an invalid-input branch, and use a separate optimized build to repeat the checks.
 
-## What the starter does
+## What the public starter does
 
 The commands build two executables. Running either on the original value of 16 prints the deliberately incorrect result `slow`.
 

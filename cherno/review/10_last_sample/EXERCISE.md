@@ -1,14 +1,14 @@
 # 10 · Zero milliseconds versus no record
 
-[Starter code and 中文题面](main.cpp)
+[中文题面](EXERCISE.zh-CN.md) · [Starter code](main.cpp)
 
 ## Exercise
 
 Store the last frame time per scene in a `map`, overwriting older values. Implement a read-only `find_last` returning `optional<int>`, and have the caller print either the value or `missing`.
 
-## What the starter does
+## What the public starter does
 
-It prints `初始场景数 0`.
+It prints `Initial scene count: 0`.
 
 ## Self-check
 
@@ -20,7 +20,7 @@ Run these commands from the repository root in Bash.
 
 ```bash
 mkdir -p build/cherno/review/10
-g++ -std=c++17 -Wall -Wextra -pedantic cherno/review/10_last_sample/main.cpp -o build/cherno/review/10/app &&
+g++ -std=c++17 -DCPP_PLAYGROUND_ENGLISH -Wall -Wextra -pedantic cherno/review/10_last_sample/main.cpp -o build/cherno/review/10/app &&
 ./build/cherno/review/10/app
 ```
 

@@ -1,12 +1,12 @@
 # 72 · Verify that the compiler used a precompiled header
 
-[Starter code and 中文题面](main.cpp)
+[中文题面](EXERCISE.zh-CN.md) · [Starter code](main.cpp)
 
 ## Exercise
 
 Write a program that inserts three integers using `common.hpp`. Build normally and with a precompiled header. Compare GCC's `-H` traces, then add a fourth integer and rebuild only the caller.
 
-## What the starter does
+## What the public starter does
 
 Both builds initially print `0` because the vector is empty. The commands also print GCC’s header trace.
 

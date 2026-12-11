@@ -1,14 +1,14 @@
 # 89–90 · Compare move construction with move assignment
 
-[Starter code and 中文题面](main.cpp)
+[中文题面](EXERCISE.zh-CN.md) · [Starter code](main.cpp)
 
 ## Exercise
 
 Use the interface and empty-state contract in [review exercise 11](../../review/11_int_buffer/EXERCISE.md). Start with its declarations and ownership model, then implement the move operations here. Record the source address, move-construct a destination, then move-assign into another object that already owns an array. Log both operations and reason about which allocation gets released.
 
-## What the starter does
+## What the public starter does
 
-It prints `待移交 3 个整数`.
+It prints `Integers to move: 3`.
 
 ## Self-check
 
@@ -20,7 +20,7 @@ Run these commands from the repository root in Bash.
 
 ```bash
 mkdir -p build/cherno/lessons/89-90
-g++ -std=c++17 -Wall -Wextra -pedantic cherno/lessons/89-90/main.cpp -o build/cherno/lessons/89-90/app && build/cherno/lessons/89-90/app
+g++ -std=c++17 -DCPP_PLAYGROUND_ENGLISH -Wall -Wextra -pedantic cherno/lessons/89-90/main.cpp -o build/cherno/lessons/89-90/app && build/cherno/lessons/89-90/app
 ```
 
 ## Lesson videos

@@ -1,14 +1,14 @@
 # 93–94 · Make your container work with range-based for
 
-[Starter code and 中文题面](main.cpp)
+[中文题面](EXERCISE.zh-CN.md) · [Starter code](main.cpp)
 
 ## Exercise
 
 Traverse the starter vector using begin, end, dereference, and prefix increment. Add a const iterator to the [`IntList` from lessons 91–92](../91-92/EXERCISE.md) using the owner and an index. Write dereference, increment, inequality, and const begin/end. Compare a hand-written loop and range-based for.
 
-## What the starter does
+## What the public starter does
 
-It prints `期望访问 3 次`.
+It prints `Expected visits: 3`.
 
 ## Self-check
 
@@ -20,7 +20,7 @@ Run these commands from the repository root in Bash.
 
 ```bash
 mkdir -p build/cherno/lessons/93-94
-g++ -std=c++17 -Wall -Wextra -pedantic cherno/lessons/93-94/main.cpp -o build/cherno/lessons/93-94/app && build/cherno/lessons/93-94/app
+g++ -std=c++17 -DCPP_PLAYGROUND_ENGLISH -Wall -Wextra -pedantic cherno/lessons/93-94/main.cpp -o build/cherno/lessons/93-94/app && build/cherno/lessons/93-94/app
 ```
 
 ## Lesson videos

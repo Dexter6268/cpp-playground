@@ -1,14 +1,14 @@
 # 08 · Apply different criteria to the same samples
 
-[Starter code and 中文题面](main.cpp)
+[中文题面](EXERCISE.zh-CN.md) · [Starter code](main.cpp)
 
 ## Exercise
 
 Write a function template `count_matching(const std::vector<int>&, Predicate)` that counts entries for which the predicate returns true. Try a normal function for even values and two lambdas testing `value >= limit`, capturing by value and by reference.
 
-## What the starter does
+## What the public starter does
 
-It prints `样本数 4`.
+It prints `Sample count: 4`.
 
 ## Self-check
 
@@ -20,7 +20,7 @@ Run these commands from the repository root in Bash.
 
 ```bash
 mkdir -p build/cherno/review/08
-g++ -std=c++17 -Wall -Wextra -pedantic cherno/review/08_count_matching/main.cpp -o build/cherno/review/08/app &&
+g++ -std=c++17 -DCPP_PLAYGROUND_ENGLISH -Wall -Wextra -pedantic cherno/review/08_count_matching/main.cpp -o build/cherno/review/08/app &&
 ./build/cherno/review/08/app
 ```
 

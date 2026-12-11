@@ -1,14 +1,14 @@
 # 66–67 · Inspect object bytes and track the active member of a union
 
-[Starter code and 中文题面](main.cpp)
+[中文题面](EXERCISE.zh-CN.md) · [Starter code](main.cpp)
 
 ## Exercise
 
 Convert `1.25f` to an integer, then use `memcpy` to examine its bytes and restore the float. Make a union with integer and float members, compare their addresses, then add a tag. Write setters and read only the active member indicated by the tag.
 
-## What the starter does
+## What the public starter does
 
-It prints `存储所需字节数 4`.
+It prints `Bytes required: 4`.
 
 ## Self-check
 
@@ -20,7 +20,7 @@ Run these commands from the repository root in Bash.
 
 ```bash
 mkdir -p build/cherno/lessons/66-67
-g++ -std=c++17 -Wall -Wextra -pedantic cherno/lessons/66-67/main.cpp -o build/cherno/lessons/66-67/app && build/cherno/lessons/66-67/app
+g++ -std=c++17 -DCPP_PLAYGROUND_ENGLISH -Wall -Wextra -pedantic cherno/lessons/66-67/main.cpp -o build/cherno/lessons/66-67/app && build/cherno/lessons/66-67/app
 ```
 
 ## Lesson videos

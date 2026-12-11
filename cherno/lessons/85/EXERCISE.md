@@ -1,12 +1,12 @@
 # 85 · Predict which overload a call selects
 
-[Starter code and 中文题面](main.cpp)
+[中文题面](EXERCISE.zh-CN.md) · [Starter code](main.cpp)
 
 ## Exercise
 
 Write `inspect` overloads taking `const std::string&` and `std::string&&`. Call them with a named string, a temporary, an explicit cast to an rvalue reference, and a named rvalue reference initialized by that cast. Only print overload labels in the functions.
 
-## What the starter does
+## What the public starter does
 
 It prints `Ada`.
 

@@ -1,14 +1,14 @@
 # 11 · Transfer ownership of a buffer
 
-[Starter code and 中文题面](main.cpp)
+[中文题面](EXERCISE.zh-CN.md) · [Starter code](main.cpp)
 
 ## Exercise
 
 Implement move construction and assignment for a noncopyable `IntBuffer` holding `unique_ptr<int[]>` and a size. Expose `size()` and `data()`. Transfer A to B by construction, then B to an already populated C by assignment, then C back to A.
 
-## What the starter does
+## What the public starter does
 
-It prints `待实现 IntBuffer`.
+It prints `IntBuffer implementation pending`.
 
 ## Self-check
 
@@ -20,7 +20,7 @@ Run these commands from the repository root in Bash.
 
 ```bash
 mkdir -p build/cherno/review/11
-g++ -std=c++17 -Wall -Wextra -pedantic cherno/review/11_int_buffer/main.cpp -o build/cherno/review/11/app &&
+g++ -std=c++17 -DCPP_PLAYGROUND_ENGLISH -Wall -Wextra -pedantic cherno/review/11_int_buffer/main.cpp -o build/cherno/review/11/app &&
 ./build/cherno/review/11/app
 ```
 

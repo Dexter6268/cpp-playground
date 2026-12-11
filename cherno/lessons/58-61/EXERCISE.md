@@ -1,14 +1,14 @@
 # 58–61 · Use two filter rules with the same name
 
-[Starter code and 中文题面](main.cpp)
+[中文题面](EXERCISE.zh-CN.md) · [Starter code](main.cpp)
 
 ## Exercise
 
 Define `audio::keep` for even values and `video::keep` for values above 12. Write a counting loop taking a function pointer. Try a lambda capturing a threshold of 18, then make the callback parameter a template parameter to support all three. Import both `keep` names in a local block to see the ambiguity, then restore qualification.
 
-## What the starter does
+## What the public starter does
 
-It prints `样本数 4`.
+It prints `Sample count: 4`.
 
 ## Self-check
 
@@ -20,7 +20,7 @@ Run these commands from the repository root in Bash.
 
 ```bash
 mkdir -p build/cherno/lessons/58-61
-g++ -std=c++17 -Wall -Wextra -pedantic cherno/lessons/58-61/main.cpp -o build/cherno/lessons/58-61/app && build/cherno/lessons/58-61/app
+g++ -std=c++17 -DCPP_PLAYGROUND_ENGLISH -Wall -Wextra -pedantic cherno/lessons/58-61/main.cpp -o build/cherno/lessons/58-61/app && build/cherno/lessons/58-61/app
 ```
 
 ## Lesson videos

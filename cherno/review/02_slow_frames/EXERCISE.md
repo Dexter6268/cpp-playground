@@ -1,12 +1,12 @@
 # 02 · Find consecutive slow frames
 
-[Starter code and 中文题面](main.cpp)
+[中文题面](EXERCISE.zh-CN.md) · [Starter code](main.cpp)
 
 ## Exercise
 
 Read integers until −1 or EOF. Ignore other negative inputs without interrupting the streak. Treat valid times above 16 ms as slow. Print the valid count, slow count, and longest slow streak.
 
-## What the starter does
+## What the public starter does
 
 It prints `0 0 0`.
 

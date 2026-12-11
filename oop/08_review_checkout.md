@@ -1,12 +1,12 @@
 # 08 Shopping cart checkout
 
-[Starter code and 中文题面](08_review_checkout.cpp)
+[中文题面](08_review_checkout.zh-CN.md) · [Starter code](08_review_checkout.cpp)
 
 ## Exercise
 
 Model named items with nonnegative unit prices in cents and quantities initially 1. A successful adjustment keeps at least one item. A cart sums subtotals and applies a rule through a shared abstract base. Support no discount, 500 cents off with a zero floor, and 10% off with fractional cents discarded.
 
-## What the starter does
+## What the public starter does
 
 It builds and exits without output.
 

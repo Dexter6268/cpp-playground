@@ -1,14 +1,14 @@
 # 108–109 · Generate useful logs when parsing fails
 
-[Starter code and 中文题面](main.cpp)
+[中文题面](EXERCISE.zh-CN.md) · [Starter code](main.cpp)
 
 ## Exercise
 
 Parse decimal volume percentages using `variant<int, Error>` in C++17. Check the entire string for syntax and handle overflow while checking the 0–100 range. Format one log line per input. If supported, compare C++23 `expected` and `println` using the same inputs.
 
-## What the starter does
+## What the public starter does
 
-It prints `待解析 7 项`.
+It prints `Inputs to parse: 7`.
 
 ## Self-check
 
@@ -20,7 +20,7 @@ Run these commands from the repository root in Bash.
 
 ```bash
 mkdir -p build/cherno/lessons/108-109
-g++ -std=c++17 -Wall -Wextra -pedantic cherno/lessons/108-109/main.cpp -o build/cherno/lessons/108-109/app && build/cherno/lessons/108-109/app
+g++ -std=c++17 -DCPP_PLAYGROUND_ENGLISH -Wall -Wextra -pedantic cherno/lessons/108-109/main.cpp -o build/cherno/lessons/108-109/app && build/cherno/lessons/108-109/app
 ```
 
 Complete the C++23 implementation before using this command. Choose a standard library providing both `<expected>` and `<print>`. For a C++20 formatting-only version, select `-std=c++20` and a library that provides `<format>`.

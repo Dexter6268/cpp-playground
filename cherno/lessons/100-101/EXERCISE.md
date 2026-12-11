@@ -1,14 +1,14 @@
 # 100–101 · Tell a score of zero apart from a missing player
 
-[Starter code and 中文题面](main.cpp)
+[中文题面](EXERCISE.zh-CN.md) · [Starter code](main.cpp)
 
 ## Exercise
 
 Write const lookups for `map` and `unordered_map` using find/end. Return a pointer to the score or `nullptr`. Compare iteration order, and test looking up a missing key with subscript on a separate mutable map.
 
-## What the starter does
+## What the public starter does
 
-It prints `表大小 2 2`.
+It prints `Map sizes: 2 2`.
 
 ## Self-check
 
@@ -20,7 +20,7 @@ Run these commands from the repository root in Bash.
 
 ```bash
 mkdir -p build/cherno/lessons/100-101
-g++ -std=c++17 -Wall -Wextra -pedantic cherno/lessons/100-101/main.cpp -o build/cherno/lessons/100-101/app && build/cherno/lessons/100-101/app
+g++ -std=c++17 -DCPP_PLAYGROUND_ENGLISH -Wall -Wextra -pedantic cherno/lessons/100-101/main.cpp -o build/cherno/lessons/100-101/app && build/cherno/lessons/100-101/app
 ```
 
 ## Lesson videos

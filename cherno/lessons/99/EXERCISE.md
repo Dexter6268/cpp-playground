@@ -1,12 +1,12 @@
 # 99 · Build an interactive desktop counter
 
-[Starter code and 中文题面](main.cpp)
+[中文题面](EXERCISE.zh-CN.md) · [Starter code](main.cpp)
 
 ## Exercise
 
 Run the existing window and locate the per-frame ImGui calls. Add increment and reset buttons. Temporarily put the counter inside the drawing loop and compare, then restore persistent state. Test holding the button.
 
-## What the starter does
+## What the public starter does
 
 Once the desktop dependencies are installed, the starter window displays 0 with no buttons.
 

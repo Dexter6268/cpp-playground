@@ -1,0 +1,35 @@
+# 跟课练习 68–71 · 调试一批经过基类接口交付的任务
+
+[English](EXERCISE.md) · [练习源码](main.cpp)
+
+## 公开骨架的起始状态
+
+骨架输出 `任务 1`、`任务 2`、`任务 3`。
+
+## 动手做
+
+1. 写 Job 和 Download 的构造、析构日志。用 `std::unique_ptr<Job>` 持有 Download，并在 Job 里声明虚析构函数。在运行前写下离开作用域时的析构顺序。
+2. 改写 report，让它借用 Job，输出三项任务的进度。对第 2 项比较 `1 / 4` 和 `static_cast<double>(1) / 4`，确认转换放在除法之前。
+3. 在 report 调用处设条件断点 id == 2。再单独试一次日志断点，记录 id 并继续执行。GDB 可用断点命令 silent、print id、continue。
+
+## 自测
+
+报告编号 1、2、3，第 2 项进度为 0.25。条件断点只停第 2 项，日志断点记录三项。析构先 Download 后 Job。说明智能指针负责哪一步，report 借用的引用在哪段时间内有效。
+
+## 编译与运行
+
+在仓库根目录的 Bash 终端执行。
+
+```bash
+mkdir -p build/cherno/lessons/68-71
+g++ -std=c++17 -Wall -Wextra -pedantic -g -O0 cherno/lessons/68-71/main.cpp -o build/cherno/lessons/68-71/app && build/cherno/lessons/68-71/app
+```
+
+安装 GDB 后可以在项目根目录运行 `gdb -ex "break report if id == 2" -ex run build/cherno/lessons/68-71/app`。在断点处输入 `print id` 查看编号，输入 `continue` 继续，最后用 `quit` 退出。
+
+## 配套视频
+
+- [68 Virtual Destructors in C++](https://www.youtube.com/watch?v=jELbKhGkEi0)
+- [69 Casting in C++](https://www.youtube.com/watch?v=pWZS1MtxI-A)
+- [70 Conditional and Action Breakpoints in C++](https://www.youtube.com/watch?v=9ncNA6Co2Nk)
+- [71 Safety in modern C++ and how to teach it](https://www.youtube.com/watch?v=CWglkNBUmD4)

@@ -1,12 +1,12 @@
 # 05–07 · Distinguish compile errors from link errors
 
-[Starter code and 中文题面](main.cpp)
+[中文题面](EXERCISE.zh-CN.md) · [Starter code](main.cpp)
 
 ## Exercise
 
 Inspect the preprocessed file and find `main`. Compile the two translation units separately, then link. Misspell the function call and compile only `main.cpp`; restore it, then link only `main.o` before trying both object files.
 
-## What the starter does
+## What the public starter does
 
 It prints `42`.
 

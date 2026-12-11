@@ -1,14 +1,14 @@
 # 76–78 · Read configuration values and their types
 
-[Starter code and 中文题面](main.cpp)
+[中文题面](EXERCISE.zh-CN.md) · [Starter code](main.cpp)
 
 ## Exercise
 
 Search key-value pairs with a loop and return `optional<Setting>`. For a present entry, use `get_if<int>` on the variant. Separately store an integer in `any`, try pointer-form casts to int and string, then replace the value with a string.
 
-## What the starter does
+## What the public starter does
 
-It prints `已准备 2 项配置`.
+It prints `Prepared 2 settings`.
 
 ## Self-check
 
@@ -20,7 +20,7 @@ Run these commands from the repository root in Bash.
 
 ```bash
 mkdir -p build/cherno/lessons/76-78
-g++ -std=c++17 -Wall -Wextra -pedantic cherno/lessons/76-78/main.cpp -o build/cherno/lessons/76-78/app && build/cherno/lessons/76-78/app
+g++ -std=c++17 -DCPP_PLAYGROUND_ENGLISH -Wall -Wextra -pedantic cherno/lessons/76-78/main.cpp -o build/cherno/lessons/76-78/app && build/cherno/lessons/76-78/app
 ```
 
 ## Lesson videos

@@ -1,12 +1,12 @@
 # 88 · Which function argument is evaluated first?
 
-[Starter code and 中文题面](main.cpp)
+[中文题面](EXERCISE.zh-CN.md) · [Starter code](main.cpp)
 
 ## Exercise
 
 Predict the possible results of `emit(next(), next())`. Run it, then store the calls in separate statements and pass the saved values. Swap the statements and test again before restoring the intended order.
 
-## What the starter does
+## What the public starter does
 
 The starter runs the original expression. Its output may be `1 2` or `2 1`.
 

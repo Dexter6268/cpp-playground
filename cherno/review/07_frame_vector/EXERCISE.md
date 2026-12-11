@@ -1,14 +1,14 @@
 # 07 · Save frame times and keep a copy for editing
 
-[Starter code and 中文题面](main.cpp)
+[中文题面](EXERCISE.zh-CN.md) · [Starter code](main.cpp)
 
 ## Exercise
 
 Reserve three slots in an empty vector. Append 16, 33, 17 while logging size and capacity, then copy the vector and change the middle element in the copy to 15.
 
-## What the starter does
+## What the public starter does
 
-It prints `初始大小 0`.
+It prints `Initial size: 0`.
 
 ## Self-check
 
@@ -20,7 +20,7 @@ Run these commands from the repository root in Bash.
 
 ```bash
 mkdir -p build/cherno/review/07
-g++ -std=c++17 -Wall -Wextra -pedantic cherno/review/07_frame_vector/main.cpp -o build/cherno/review/07/app &&
+g++ -std=c++17 -DCPP_PLAYGROUND_ENGLISH -Wall -Wextra -pedantic cherno/review/07_frame_vector/main.cpp -o build/cherno/review/07/app &&
 ./build/cherno/review/07/app
 ```
 

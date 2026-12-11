@@ -1,12 +1,12 @@
 # 24–25 · Predict construction and destruction order from scope
 
-[Starter code and 中文题面](main.cpp)
+[中文题面](EXERCISE.zh-CN.md) · [Starter code](main.cpp)
 
 ## Exercise
 
 Write constructor and destructor logs for `Recording`. Create A in an outer scope, B and C in an inner scope, then print `checkpoint`. Predict the order, then move C after the checkpoint and predict again.
 
-## What the starter does
+## What the public starter does
 
 It prints `checkpoint`.
 

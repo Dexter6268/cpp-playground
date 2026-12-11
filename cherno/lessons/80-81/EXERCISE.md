@@ -1,14 +1,14 @@
 # 80–81 · Compare copying a substring with borrowing a view
 
-[Starter code and 中文题面](main.cpp)
+[中文题面](EXERCISE.zh-CN.md) · [Starter code](main.cpp)
 
 ## Exercise
 
 Count WAV filenames with `string::substr` and then with `string_view::substr`. Handle names shorter than the suffix. Measure both scans with `steady_clock` and draw the time intervals. Compare a short suffix and a longer substring, keeping the source strings alive.
 
-## What the starter does
+## What the public starter does
 
-It prints `文件数 5`.
+It prints `File count: 5`.
 
 ## Self-check
 
@@ -20,7 +20,7 @@ Run these commands from the repository root in Bash.
 
 ```bash
 mkdir -p build/cherno/lessons/80-81
-g++ -std=c++17 -Wall -Wextra -pedantic cherno/lessons/80-81/main.cpp -o build/cherno/lessons/80-81/app && build/cherno/lessons/80-81/app
+g++ -std=c++17 -DCPP_PLAYGROUND_ENGLISH -Wall -Wextra -pedantic cherno/lessons/80-81/main.cpp -o build/cherno/lessons/80-81/app && build/cherno/lessons/80-81/app
 ```
 
 ## Lesson videos

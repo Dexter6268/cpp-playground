@@ -1,12 +1,12 @@
 # 30–32 · Make two independent copies of the same text
 
-[Starter code and 中文题面](main.cpp)
+[中文题面](EXERCISE.zh-CN.md) · [Starter code](main.cpp)
 
 ## Exercise
 
 Inspect the characters and terminator of the array initialized from `"HUD"`. Change its first letter to M and the string copy's last letter to B. Also bind the literal to a `const char*` and see what happens if you try to assign through it.
 
-## What the starter does
+## What the public starter does
 
 It prints `HUD HUD`.
 

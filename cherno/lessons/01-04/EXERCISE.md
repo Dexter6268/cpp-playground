@@ -1,12 +1,12 @@
 # 01–04 · Run your first program on your system
 
-[Starter code and 中文题面](main.cpp)
+[中文题面](EXERCISE.zh-CN.md) · [Starter code](main.cpp)
 
 ## Exercise
 
 Set up the compiler for your platform and build the starter program. Locate the source and executable. Change the output to `ready`, rebuild, then edit it to `ready 2` and run the existing executable before rebuilding again.
 
-## What the starter does
+## What the public starter does
 
 It prints `hello`.
 

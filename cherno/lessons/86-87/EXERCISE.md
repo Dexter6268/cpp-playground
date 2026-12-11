@@ -1,12 +1,12 @@
 # 86–87 · Catch resource leaks and output regressions in an automated build
 
-[Starter code and 中文题面](main.cpp)
+[中文题面](EXERCISE.zh-CN.md) · [Starter code](main.cpp)
 
 ## Exercise
 
 Write a local script that builds, runs, and checks stdout, returning failure on any mismatch. In the exercise, add an `fopen` success path that returns without closing the file. Use GCC's `-fanalyzer -Werror`, then add `fclose`. Change the expected output temporarily and run the same script in CI.
 
-## What the starter does
+## What the public starter does
 
 It prints `ready`.
 

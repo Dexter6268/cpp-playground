@@ -1,12 +1,12 @@
 # 22–23 · Share an error count between two loggers
 
-[Starter code and 中文题面](main.cpp)
+[中文题面](EXERCISE.zh-CN.md) · [Starter code](main.cpp)
 
 ## Exercise
 
 Implement `Logger` with an instance message count and a shared static error count. Define and initialize the shared member in `logger.cpp`. Classify incoming messages with `Level` and inspect the shared count through the class and through an instance.
 
-## What the starter does
+## What the public starter does
 
 It builds and exits without output.
 

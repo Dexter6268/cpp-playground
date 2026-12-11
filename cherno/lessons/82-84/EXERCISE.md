@@ -1,14 +1,14 @@
 # 82–84 · Does a short string allocate memory?
 
-[Starter code and 中文题面](main.cpp)
+[中文题面](EXERCISE.zh-CN.md) · [Starter code](main.cpp)
 
 ## Exercise
 
 Implement a singleton `Stats::instance()` as a function-local static. Add successful allocation and non-null deallocation counts to the starter hooks. Check one direct allocation and release, then measure fresh strings of lengths 3, 32, and 256. Record counts before printing.
 
-## What the starter does
+## What the public starter does
 
-It prints `待测长度数 3`.
+It prints `Lengths to test: 3`.
 
 ## Self-check
 
@@ -20,7 +20,7 @@ Run these commands from the repository root in Bash.
 
 ```bash
 mkdir -p build/cherno/lessons/82-84
-g++ -std=c++17 -Wall -Wextra -pedantic cherno/lessons/82-84/main.cpp -o build/cherno/lessons/82-84/app && build/cherno/lessons/82-84/app
+g++ -std=c++17 -DCPP_PLAYGROUND_ENGLISH -Wall -Wextra -pedantic cherno/lessons/82-84/main.cpp -o build/cherno/lessons/82-84/app && build/cherno/lessons/82-84/app
 ```
 
 ## Lesson videos

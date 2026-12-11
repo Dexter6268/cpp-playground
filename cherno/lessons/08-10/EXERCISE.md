@@ -1,12 +1,12 @@
 # 08–10 · Compute a pixel count with variables, a function, and a header
 
-[Starter code and 中文题面](main.cpp)
+[中文题面](EXERCISE.zh-CN.md) · [Starter code](main.cpp)
 
 ## Exercise
 
 Store width and height as integers, then compute their product. Move the calculation into `pixels`: declare it in `pixels.h`, define it in `pixels.cpp`, and call it from `main.cpp`. Rename a parameter in the definition and see whether the header must change.
 
-## What the starter does
+## What the public starter does
 
 It prints the two input dimensions, `7 4`.
 

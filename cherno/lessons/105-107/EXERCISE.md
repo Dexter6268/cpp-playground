@@ -1,14 +1,14 @@
 # 105–107 · Track game characters with observers that can expire
 
-[Starter code and 中文题面](main.cpp)
+[中文题面](EXERCISE.zh-CN.md) · [Starter code](main.cpp)
 
 ## Exercise
 
 Create shared owners for A, B, and C and a weak observer list. Print locked characters, release B's last owner, and write cleanup. Compare reserving three slots with constructing three empty observers, then compare push and emplace. Give owner and observer variables descriptive names.
 
-## What the starter does
+## What the public starter does
 
-It prints `A 已创建，观察项 0`.
+It prints `A created, observers: 0`.
 
 ## Self-check
 
@@ -20,7 +20,7 @@ Run these commands from the repository root in Bash.
 
 ```bash
 mkdir -p build/cherno/lessons/105-107
-g++ -std=c++17 -Wall -Wextra -pedantic cherno/lessons/105-107/main.cpp -o build/cherno/lessons/105-107/app && build/cherno/lessons/105-107/app
+g++ -std=c++17 -DCPP_PLAYGROUND_ENGLISH -Wall -Wextra -pedantic cherno/lessons/105-107/main.cpp -o build/cherno/lessons/105-107/app && build/cherno/lessons/105-107/app
 ```
 
 ## Lesson videos

@@ -1,14 +1,14 @@
 # 95–97 · Practice bitwise operations with three switches
 
-[Starter code and 中文题面](main.cpp)
+[中文题面](EXERCISE.zh-CN.md) · [Starter code](main.cpp)
 
 ## Exercise
 
 Choose three options for a small tool. For the sample player, use bits 0, 1, and 2 for subtitles, loop, and mute. Build unsigned masks by shifting and write set, query, toggle, and clear operations. Predict each binary state first.
 
-## What the starter does
+## What the public starter does
 
-It prints `初始掩码 0`.
+It prints `Initial mask: 0`.
 
 ## Self-check
 
@@ -20,7 +20,7 @@ Run these commands from the repository root in Bash.
 
 ```bash
 mkdir -p build/cherno/lessons/95-97
-g++ -std=c++17 -Wall -Wextra -pedantic cherno/lessons/95-97/main.cpp -o build/cherno/lessons/95-97/app && build/cherno/lessons/95-97/app
+g++ -std=c++17 -DCPP_PLAYGROUND_ENGLISH -Wall -Wextra -pedantic cherno/lessons/95-97/main.cpp -o build/cherno/lessons/95-97/app && build/cherno/lessons/95-97/app
 ```
 
 ## Lesson videos

@@ -1,14 +1,14 @@
 # 113–114 · Keep an object alive while a callback unregisters it
 
-[Starter code and 中文题面](main.cpp)
+[中文题面](EXERCISE.zh-CN.md) · [Starter code](main.cpp)
 
 ## Exercise
 
 Implement a single-threaded registry owning tasks through `shared_ptr`. A callback logs start, unregisters itself, then logs finish. Copy an owning pointer before dispatch, release any setup owner before the call, and observe through a `weak_ptr`.
 
-## What the starter does
+## What the public starter does
 
-It prints `观察者可用 1`, then `destroy`.
+It prints `Observer valid: 1`, then `destroy`.
 
 ## Self-check
 
@@ -20,7 +20,7 @@ Run these commands from the repository root in Bash.
 
 ```bash
 mkdir -p build/cherno/lessons/113-114
-g++ -std=c++17 -Wall -Wextra -pedantic cherno/lessons/113-114/main.cpp -o build/cherno/lessons/113-114/app && build/cherno/lessons/113-114/app
+g++ -std=c++17 -DCPP_PLAYGROUND_ENGLISH -Wall -Wextra -pedantic cherno/lessons/113-114/main.cpp -o build/cherno/lessons/113-114/app && build/cherno/lessons/113-114/app
 ```
 
 ## Lesson videos

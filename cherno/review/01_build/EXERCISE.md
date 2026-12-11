@@ -1,12 +1,12 @@
 # 01 · Why can a build fail after both source files compile?
 
-[Starter code and 中文题面](main.cpp)
+[中文题面](EXERCISE.zh-CN.md) · [Starter code](main.cpp)
 
 ## Exercise
 
 Declare `int twice(int value)` in `twice.h`, implement it in `twice.cpp`, and print `twice(-3)` from `main.cpp`. Compile the two source files independently, then link both objects. Try linking just the caller.
 
-## What the starter does
+## What the public starter does
 
 The two files compile and link, but the starter prints nothing. The deliberate link failure becomes observable after adding the call to `twice`.
 

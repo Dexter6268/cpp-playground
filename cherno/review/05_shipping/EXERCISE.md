@@ -1,12 +1,12 @@
 # 05 · Add a fourth shipping option
 
-[Starter code and 中文题面](main.cpp)
+[中文题面](EXERCISE.zh-CN.md) · [Starter code](main.cpp)
 
 ## Exercise
 
 Find where `print_price` calls through a base reference. Add group shipping for positive whole kilograms, costing 6 for the first 2 kg and 3 per extra kg. Temporarily remove `const` from your override while keeping `override`, then restore it.
 
-## What the starter does
+## What the public starter does
 
 It builds and exits without output.
 

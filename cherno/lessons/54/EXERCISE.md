@@ -1,12 +1,12 @@
 # 54 · When are objects of the same type destroyed?
 
-[Starter code and 中文题面](main.cpp)
+[中文题面](EXERCISE.zh-CN.md) · [Starter code](main.cpp)
 
 ## Exercise
 
 Log construction and destruction of two samples. Make one a local object and own the other with a `unique_ptr` created in an inner scope. Inspect the addresses of the local object, pointer variable, and managed object. Move the declaration of the owner to the outer scope and compare destruction timing.
 
-## What the starter does
+## What the public starter does
 
 It prints `outside`.
 

@@ -1,14 +1,14 @@
 # 62–65 · Process two rows concurrently, then sort their results
 
-[Starter code and 中文题面](main.cpp)
+[中文题面](EXERCISE.zh-CN.md) · [Starter code](main.cpp)
 
 ## Exercise
 
 Sum the two rows serially, then launch one thread per row and give each a separate result slot. Read the results after both joins. Measure from before launch to after the joins, then sort by descending sum while preserving the row IDs.
 
-## What the starter does
+## What the public starter does
 
-It prints `第一行的首项 3`.
+It prints `First value in row one: 3`.
 
 ## Self-check
 
@@ -20,7 +20,7 @@ Run these commands from the repository root in Bash.
 
 ```bash
 mkdir -p build/cherno/lessons/62-65
-g++ -std=c++17 -Wall -Wextra -pedantic -pthread cherno/lessons/62-65/main.cpp -o build/cherno/lessons/62-65/app && build/cherno/lessons/62-65/app
+g++ -std=c++17 -DCPP_PLAYGROUND_ENGLISH -Wall -Wextra -pedantic -pthread cherno/lessons/62-65/main.cpp -o build/cherno/lessons/62-65/app && build/cherno/lessons/62-65/app
 ```
 
 ## Lesson videos

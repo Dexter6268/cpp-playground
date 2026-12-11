@@ -1,12 +1,12 @@
 # 49–51 · Use one header for two kinds of libraries
 
-[Starter code and 中文题面](main.cpp)
+[中文题面](EXERCISE.zh-CN.md) · [Starter code](main.cpp)
 
 ## Exercise
 
 Implement `total` and call it through the shared header. Build both static and shared libraries and link each to the same caller. Inspect dependencies with `ldd`. Add one to the implementation's result and rebuild only the two libraries before running the old executables.
 
-## What the starter does
+## What the public starter does
 
 The caller compiles without calling `total`. Both executables are silent. After linking a real call, compare the two dependency lists.
 

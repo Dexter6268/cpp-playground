@@ -1,12 +1,12 @@
 # 39–41 · Define addition for durations in milliseconds
 
-[Starter code and 中文题面](main.cpp)
+[中文题面](EXERCISE.zh-CN.md) · [Starter code](main.cpp)
 
 ## Exercise
 
 Create a `Duration` from milliseconds and implement addition that returns a new value. Write `add_ms` to mutate the receiver and return `*this` by reference. Compare separate and chained calls. Try passing an integer to a Duration parameter with and without an `explicit` constructor.
 
-## What the starter does
+## What the public starter does
 
 It builds and exits without output.
 

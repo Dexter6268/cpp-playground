@@ -1,14 +1,14 @@
 # 03 · Tell zero stock apart from a missing item
 
-[Starter code and 中文题面](main.cpp)
+[中文题面](EXERCISE.zh-CN.md) · [Starter code](main.cpp)
 
 ## Exercise
 
 Implement `take_one(int&)` to mutate positive stock and return success. Implement `try_take(int*)` to handle a missing item and reuse the reference version when the pointer is valid.
 
-## What the starter does
+## What the public starter does
 
-It prints `初始库存 2`.
+It prints `Initial stock: 2`.
 
 ## Self-check
 
@@ -20,7 +20,7 @@ Run these commands from the repository root in Bash.
 
 ```bash
 mkdir -p build/cherno/review/03
-g++ -std=c++17 -Wall -Wextra -pedantic cherno/review/03_stock/main.cpp -o build/cherno/review/03/app &&
+g++ -std=c++17 -DCPP_PLAYGROUND_ENGLISH -Wall -Wextra -pedantic cherno/review/03_stock/main.cpp -o build/cherno/review/03/app &&
 ./build/cherno/review/03/app
 ```
 

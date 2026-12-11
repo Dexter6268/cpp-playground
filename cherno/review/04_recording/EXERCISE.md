@@ -1,12 +1,12 @@
 # 04 · Predict when a recording is destroyed
 
-[Starter code and 中文题面](main.cpp)
+[中文题面](EXERCISE.zh-CN.md) · [Starter code](main.cpp)
 
 ## Exercise
 
 Log `+ID` from the constructor and `-ID` from the destructor. Create A outside a block and B and C inside it, then print `checkpoint`. Predict the logs before running each version.
 
-## What the starter does
+## What the public starter does
 
 It prints `checkpoint`.
 

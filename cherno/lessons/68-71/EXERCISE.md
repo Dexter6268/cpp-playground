@@ -1,14 +1,14 @@
 # 68–71 · Debug tasks through a base-class interface
 
-[Starter code and 中文题面](main.cpp)
+[中文题面](EXERCISE.zh-CN.md) · [Starter code](main.cpp)
 
 ## Exercise
 
 Log construction and destruction of `Job` and `Download` and own the derived instance through `unique_ptr<Job>` with a virtual base destructor. Report three tasks through a borrowed base reference and compare integer division with casting before division. Try a conditional breakpoint for task 2 and a logging breakpoint that continues.
 
-## What the starter does
+## What the public starter does
 
-It prints `任务 1`, then `任务 2`, then `任务 3`.
+It prints `Job 1`, then `Job 2`, then `Job 3`.
 
 ## Self-check
 
@@ -22,7 +22,7 @@ With GDB, run `gdb -ex "break report if id == 2" -ex run build/cherno/lessons/68
 
 ```bash
 mkdir -p build/cherno/lessons/68-71
-g++ -std=c++17 -Wall -Wextra -pedantic -g -O0 cherno/lessons/68-71/main.cpp -o build/cherno/lessons/68-71/app && build/cherno/lessons/68-71/app
+g++ -std=c++17 -DCPP_PLAYGROUND_ENGLISH -Wall -Wextra -pedantic -g -O0 cherno/lessons/68-71/main.cpp -o build/cherno/lessons/68-71/app && build/cherno/lessons/68-71/app
 ```
 
 ## Lesson videos

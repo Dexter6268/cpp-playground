@@ -1,12 +1,12 @@
 # 01 Classes, objects, and constructors
 
-[Starter code and 中文题面](01_class_and_object.cpp)
+[中文题面](01_class_and_object.zh-CN.md) · [Starter code](01_class_and_object.cpp)
 
 ## Exercise
 
 Run the C++ example and compare it with the commented Python example. Add an `add_score(int points)` method to `Student` and use it to give Bob three points.
 
-## What the starter does
+## What the public starter does
 
 It prints `Alice: 85`, then `Bob: 90`.
 

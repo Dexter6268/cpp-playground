@@ -1,12 +1,12 @@
 # 55–57 · Add a diagnostic you can enable for a fixed-size array
 
-[Starter code and 中文题面](main.cpp)
+[中文题面](EXERCISE.zh-CN.md) · [Starter code](main.cpp)
 
 ## Exercise
 
 Sum a `std::array` with a loop. Spell out the return type of `size()`, then use `auto`. Add a fourth value and check the loop. Use `#ifdef TRACE` to control a first-element diagnostic on stderr; build once with `-DTRACE` and once without.
 
-## What the starter does
+## What the public starter does
 
 It builds and exits without output.
 

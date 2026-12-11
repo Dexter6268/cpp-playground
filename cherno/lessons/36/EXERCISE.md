@@ -1,12 +1,12 @@
 # 36 · Select a status with the conditional operator
 
-[Starter code and 中文题面](main.cpp)
+[中文题面](EXERCISE.zh-CN.md) · [Starter code](main.cpp)
 
 ## Exercise
 
 Write a function selecting `ready` for nonnegative IDs and `invalid` otherwise. First use if/else, then initialize the status with the conditional operator.
 
-## What the starter does
+## What the public starter does
 
 It builds and exits without output.
 

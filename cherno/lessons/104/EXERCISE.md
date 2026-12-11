@@ -1,12 +1,12 @@
 # 104 · Run a small game in the browser
 
-[Starter code and 中文题面](main.cpp)
+[中文题面](EXERCISE.zh-CN.md) · [Starter code](main.cpp)
 
 ## Exercise
 
 Build the Web starter and find the function called every frame. Implement the space counter. Compare held-key detection with just-pressed detection, and add a status message.
 
-## What the starter does
+## What the public starter does
 
 Once the Web dependencies are installed, the starter displays 0 and ignores space presses.
 

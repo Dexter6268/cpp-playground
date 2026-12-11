@@ -1,12 +1,12 @@
 # 04 Inheritance
 
-[Starter code and 中文题面](04_inheritance.cpp)
+[中文题面](04_inheritance.zh-CN.md) · [Starter code](04_inheritance.cpp)
 
 ## Exercise
 
 Derive `Cat` from `Animal`, initialize its base with the name, and add `meow()` using the inherited getter.
 
-## What the starter does
+## What the public starter does
 
 It prints `Wangcai`, then `Wangcai: woof`.
 

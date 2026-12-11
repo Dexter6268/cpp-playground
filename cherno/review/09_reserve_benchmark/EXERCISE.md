@@ -1,14 +1,14 @@
 # 09 · How many reallocations does reserving capacity avoid?
 
-[Starter code and 中文题面](main.cpp)
+[中文题面](EXERCISE.zh-CN.md) · [Starter code](main.cpp)
 
 ## Exercise
 
 Append 0 through 99,999 to fresh vectors with and without `reserve(100000)`. First count changes in capacity during appends. Then remove that instrumentation and time each run from creation through completion, including reserve. Alternate the two `-O2` modes seven times each.
 
-## What the starter does
+## What the public starter does
 
-It prints `每轮样本数 100000`.
+It prints `Samples per run: 100000`.
 
 ## Self-check
 
@@ -20,7 +20,7 @@ Run these commands from the repository root in Bash.
 
 ```bash
 mkdir -p build/cherno/review/09
-g++ -std=c++17 -Wall -Wextra -pedantic -O2 cherno/review/09_reserve_benchmark/main.cpp -o build/cherno/review/09/app &&
+g++ -std=c++17 -DCPP_PLAYGROUND_ENGLISH -Wall -Wextra -pedantic -O2 cherno/review/09_reserve_benchmark/main.cpp -o build/cherno/review/09/app &&
 ./build/cherno/review/09/app
 ```
 

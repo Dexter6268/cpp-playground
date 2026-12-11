@@ -1,12 +1,12 @@
 # 05 Runtime polymorphism
 
-[Starter code and 中文题面](05_polymorphism.cpp)
+[中文题面](05_polymorphism.zh-CN.md) · [Starter code](05_polymorphism.cpp)
 
 ## Exercise
 
 Add `Triangle` whose area is base times height divided by 2. Pass it to `show_area`. Temporarily remove `const` from the override and observe the diagnostic before restoring it.
 
-## What the starter does
+## What the public starter does
 
 It prints `12`, then `12.5664`.
 

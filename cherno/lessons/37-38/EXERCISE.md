@@ -1,12 +1,12 @@
 # 37–38 · Compare when two recordings are destroyed
 
-[Starter code and 中文题面](main.cpp)
+[中文题面](EXERCISE.zh-CN.md) · [Starter code](main.cpp)
 
 ## Exercise
 
 Log construction and destruction of recordings. Make recording 3 a local object and allocate recording 4 with `new`. Delete recording 4 before printing `stop`, then move only the delete after the message and test again.
 
-## What the starter does
+## What the public starter does
 
 It prints `stop`.
 

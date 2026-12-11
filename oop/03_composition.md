@@ -1,12 +1,12 @@
 # 03 Composition
 
-[Starter code and 中文题面](03_composition.cpp)
+[中文题面](03_composition.zh-CN.md) · [Starter code](03_composition.cpp)
 
 ## Exercise
 
 Add `stop()` to `Engine` and `Car`. Have the car delegate stopping to its own engine. The commented Python starter shows the same ownership relationship.
 
-## What the starter does
+## What the public starter does
 
 It prints `true false`.
 

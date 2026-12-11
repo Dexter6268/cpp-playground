@@ -6,7 +6,7 @@ If you're new to C++, start by building and running a small program yourself. Th
 
 The Cherno is the YouTube name of Yan Chernikov, a programmer who teaches C++ and makes the Hazel game engine. His C++ videos cover topics from setting up a compiler to understanding how objects and containers work. The follow-along exercises here give you something to write and test after watching. [The Cherno on YouTube](https://www.youtube.com/@TheCherno) · [C++ playlist](https://www.youtube.com/playlist?list=PLlrATfBNZ98dudnM48yfGUldqGD0S4FFb)
 
-A collection of C++ exercises with starter code, instructions, expected results, and build commands. Use the series links below for English exercise pages. Each page links to the shared C++ starter code and its Chinese instructions.
+A collection of C++ exercises with starter code, instructions, expected results, and build commands. Use the series links below for English exercise pages. Each exercise links to a Chinese counterpart and shares the same C++ starter, with comments and TODOs in both languages. Where a command-line program has localized messages, the English build command selects them with `-DCPP_PLAYGROUND_ENGLISH`. Builds without the flag use Chinese for those messages.
 
 ## Exercise series
 
@@ -35,6 +35,8 @@ The starter prints `hello`. Change it to `ready`, rebuild, and finish the experi
 ## Repository checks
 
 On a fresh checkout of the public starters with Git, Python 3, and GCC on Linux, run `python3 scripts/check_repository.py` from the repository root. GitHub Actions runs the same checks on the public starters.
+
+The checks compare the starter output. Run them on the public `main` branch so that your own exercise changes do not affect the results.
 
 ## License and credits
 

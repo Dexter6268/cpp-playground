@@ -1,14 +1,14 @@
 # 42–45 · Transfer, copy, and share game saves
 
-[Starter code and 中文题面](main.cpp)
+[中文题面](EXERCISE.zh-CN.md) · [Starter code](main.cpp)
 
 ## Exercise
 
-Complete or run the unique-ownership checks for moving the 42-level save from `quick` to `manual`. Log one copy construction to make an independent backup, then edit its level. Compare `p->level` and `(*p).level`. Finish the two-window cache using owning `shared_ptr` values and a non-owning `weak_ptr` cache.
+Implement `preview` and `move_save`, then run the unique-ownership checks for moving the 42-level save from `quick` to `manual`. Log one copy construction to make an independent backup, then edit its level. Compare `p->level` and `(*p).level`. Finish the two-window cache using owning `shared_ptr` values and a non-owning `weak_ptr` cache.
 
-## What the starter does
+## What the public starter does
 
-The executable builds, then intentionally stops at the preview check with exit status 1 until the preview is implemented.
+The executable builds. Running it reports `Save preview failed` and exits with status 1 until the preview is implemented.
 
 ## Self-check
 
@@ -20,7 +20,7 @@ Run these commands from the repository root in Bash.
 
 ```bash
 mkdir -p build/cherno/lessons/42-45
-g++ -std=c++17 -Wall -Wextra -pedantic cherno/lessons/42-45/main.cpp -o build/cherno/lessons/42-45/app && build/cherno/lessons/42-45/app
+g++ -std=c++17 -DCPP_PLAYGROUND_ENGLISH -Wall -Wextra -pedantic cherno/lessons/42-45/main.cpp -o build/cherno/lessons/42-45/app && build/cherno/lessons/42-45/app
 ```
 
 ## Lesson videos

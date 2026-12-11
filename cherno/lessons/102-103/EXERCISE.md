@@ -1,14 +1,14 @@
 # 102–103 · Organize a reusable project around a duration type
 
-[Starter code and 中文题面](main.cpp)
+[中文题面](EXERCISE.zh-CN.md) · [Starter code](main.cpp)
 
 ## Exercise
 
 Locate the header, implementation, and caller. Implement an explicit conversion from milliseconds to seconds. Call it with `static_cast<double>`, then try an implicit initialization and restore the explicit call.
 
-## What the starter does
+## What the public starter does
 
-It prints `测试时长为 1250 毫秒`.
+It prints `Test duration: 1250 ms`.
 
 ## Self-check
 
@@ -20,7 +20,7 @@ Run these commands from the repository root in Bash.
 
 ```bash
 mkdir -p build/cherno/lessons/102-103
-g++ -std=c++17 -Wall -Wextra -pedantic -Icherno/lessons/102-103/include cherno/lessons/102-103/main.cpp cherno/lessons/102-103/src/milliseconds.cpp -o build/cherno/lessons/102-103/app && build/cherno/lessons/102-103/app
+g++ -std=c++17 -DCPP_PLAYGROUND_ENGLISH -Wall -Wextra -pedantic -Icherno/lessons/102-103/include cherno/lessons/102-103/main.cpp cherno/lessons/102-103/src/milliseconds.cpp -o build/cherno/lessons/102-103/app && build/cherno/lessons/102-103/app
 ```
 
 ## Lesson videos
